@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28 22:39:00",
+  "updated_at": "2026-11-29 13:53:44",
   "markets": {
-    "usd_try_kapalicarsi": "50.77 TL",
-    "eur_try_kapalicarsi": "55.58 TL",
+    "usd_try_kapalicarsi": "50.79 TL",
+    "eur_try_kapalicarsi": "55.60 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
@@ -41,28 +41,28 @@
     ],
     "geo_news": [
       {
-        "title": "Ankara Cumhuriyet Başsavcılığı Soğuksu Milli Parkı'nda 2 boz ayının vurulmasına ilişkin soruşturma başlattı",
+        "title": "Dışişleri Bakanlığından \"Filistin Halkıyla Uluslararası Dayanışma Günü\" paylaşımı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/ankara-cumhuriyet-bassavciligi-soguksu-milli-parkinda-2-boz-ayinin-vurulmasina-iliskin-sorusturma-baslatti/4141705",
-        "summary": "Ankara Cumhuriyet Başsavcılığı, Kızılcahamam'daki Soğuksu Milli Parkı'nda 2 boz ayının vurulmasına ilişkin soruşturma başlattı."
+        "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-filistin-halkiyla-uluslararasi-dayanisma-gunu-paylasimi/4142078",
+        "summary": "Dışişleri Bakanlığı, bağımsız ve egemen bir Filistin Devleti kuruluncaya kadar Türkiye'nin dost ve kardeş Filistin halkının kutsal ve haklı davasında her daim yanında olacağını vur..."
       },
       {
-        "title": "İletişim Başkanı Duran: Dünyanın gözü önünde İsrail eliyle gerçekleştirilen bir soykırımı her platformda anlatıyoruz",
+        "title": "Karz-ı hasen İstanbul'daki uluslararası sempozyumda ele alınıyor",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-dunyanin-gozu-onunde-israil-eliyle-gerceklestirilen-bir-soykirimi-her-platformda-anlatiyoruz/4141668",
-        "summary": "İletişim Başkanı Duran \"Bu çağda dünyanın gözü önünde İsrail eliyle gerçekleştirilen ve 3 yılı aşkın süredir devam eden bir soykırımı her platformda anlatıyoruz. Tüm bu mesajlar te..."
+        "url": "https://www.aa.com.tr/tr/gundem/karz-i-hasen-istanbuldaki-uluslararasi-sempozyumda-ele-aliniyor/4142077",
+        "summary": "Karzı Hasen Vakfı, İstanbul Üniversitesi ve Fatih Sultan Mehmet Vakıf Üniversitesi işbirliğiyle İstanbul'da dün başlayan Uluslararası Karz Sempozyumu sürüyor."
       },
       {
-        "title": "Kars'ta bir bozayı yavrularıyla mahallede yiyecek aradı",
+        "title": "İletişim Başkanlığınca Yapay Zeka ve İletişim Forumu düzenlenecek",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/karsta-bir-bozayi-yavrulariyla-mahallede-yiyecek-aradi/4141629",
-        "summary": "Kars'ın Sarıkamış ilçesinde bir bozayı, yavrularıyla geldiği mahallede çöp konteynerlerinde beslenmeye çalıştı."
+        "url": "https://www.aa.com.tr/tr/gundem/iletisim-baskanliginca-yapay-zeka-ve-iletisim-forumu-duzenlenecek/4142064",
+        "summary": "Cumhurbaşkanlığı İletişim Başkanlığınca, kamuda yapay zeka uygulamaları, iletişimin dönüşümü, dezenformasyonla mücadele, veri güvenliği ve dijital mahremiyet konularının ele alınac..."
       },
       {
-        "title": "Türk Hava Kuvvetleri personeli NATO Geliştirilmiş Hava Polisliği Blok-73 görevini devraldı",
+        "title": "İçişleri Bakanlığından kuvvetli yağış ve fırtına uyarısı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/turk-hava-kuvvetleri-personeli-nato-gelistirilmis-hava-polisligi-blok-73-gorevini-devraldi/4141620",
-        "summary": "Milli Savunma Bakanlığı (MSB), Hava Kuvvetleri Komutanlığına bağlı 5'inci Ana Jet Üs Komutanlığından 5 F-16 savaş uçağı ve 109 personelin, NATO Geliştirilmiş Hava Polisliği Blok-73..."
+        "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-kuvvetli-yagis-ve-firtina-uyarisi/4142052",
+        "summary": "İçişleri Bakanlığınca, yurdun birçok bölgesinde beklenen kuvvetli yağış, kar ve fırtınaya karşı vatandaşlar uyarıldı."
       }
     ]
   }
