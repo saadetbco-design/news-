@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-11-29 22:57:27",
+  "updated_at": "2026-11-30 16:25:54",
   "markets": {
     "usd_try_kapalicarsi": "50.79 TL",
-    "eur_try_kapalicarsi": "55.60 TL",
+    "eur_try_kapalicarsi": "55.55 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Hackers breach US Air Force flagship Cloud One computing platform",
-    "bullet_1": "Hackers breach US Air Force flagship Cloud One computing platform",
-    "bullet_2": "A race for lifesaving battlefield drones | Defense News Weekly Full Episode 11.24.26",
-    "bullet_3": "Leonardo rolls out first M-346 jet for Italy’s Air Force stunt flying unit",
+    "red_alert": "SON DAKİKA: Army misused emergency contracts for billions in purchases, IG finds",
+    "bullet_1": "Army misused emergency contracts for billions in purchases, IG finds",
+    "bullet_2": "Hackers breach US Air Force flagship Cloud One computing platform",
+    "bullet_3": "A race for lifesaving battlefield drones | Defense News Weekly Full Episode 11.24.26",
     "defense_news": [
+      {
+        "title": "Army misused emergency contracts for billions in purchases, IG finds",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/news/pentagon-congress/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds/",
+        "summary": "A government audit of a special federal contracting authority intended to accelerate the buying process in emergency situations found that the Army had used the special provision f..."
+      },
       {
         "title": "Hackers breach US Air Force flagship Cloud One computing platform",
         "source": "DEFENSE NEWS",
@@ -31,37 +37,31 @@
         "source": "DEFENSE NEWS",
         "url": "https://www.defensenews.com/global/europe/2026/11/27/leonardo-rolls-out-first-m-346-jet-for-italys-air-force-stunt-flying-unit/",
         "summary": "The M-346 jets configured for display team flying will be delivered to the Frecce Tricolori team between 2027 and 2028, Leonardo said in a statement."
-      },
-      {
-        "title": "France kicks off defense-industry pact to build up counter-drone efforts",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts/",
-        "summary": "The wars in Ukraine and the Middle East have been a “quite brutal reality check,” and French forces have an urgent need for counter-drone capabilities, said Alice Rufo, France’s ju..."
       }
     ],
     "geo_news": [
       {
-        "title": "Al Sharq Forum 2026'da Arapçanın dijital dünyadaki yeri ele alındı",
+        "title": "Cumhurbaşkanı Erdoğan'ın \"Daha Adil Bir Dünya Mümkün\" kitabının Özbekçe çevirisi Taşkent'te tanıtıldı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/al-sharq-forum-2026da-arapcanin-dijital-dunyadaki-yeri-ele-alindi/4142210",
-        "summary": "İstanbul'da düzenlenen ve Anadolu Ajansının (AA) global iletişim ortağı olduğu Al Sharq Forum 2026 kapsamında \"BilAraby: Kendi Bilgisini Üreten Bir Bölge\" paneli düzenlendi."
+        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdoganin-daha-adil-bir-dunya-mumkun-kitabinin-ozbekce-cevirisi-taskentte-tanitildi/4143125",
+        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın \"Daha Adil Bir Dünya Mümkün\" adlı kitabının Özbekçe çevirisi Özbekistan'ın başkenti Taşkent'te tanıtıldı."
       },
       {
-        "title": "Antalya'da bir kadını darbeden kurye tutuklandı",
+        "title": "Bakan Göktaş'tan Yeni Parti Genel Başkanı Özel'in açıklamalarına tepki",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/antalyada-bir-kadini-darbeden-kurye-tutuklandi-/4142162",
-        "summary": "Adalet Bakanı Akın Gürlek, Antalya'nın Muratpaşa ilçesinde yemek siparişini teslim almak isteyen bir kadını darbeden kuryenin tutuklandığını bildirdi."
+        "url": "https://www.aa.com.tr/tr/gundem/bakan-goktastan-yeni-parti-genel-baskani-ozelin-aciklamalarina-tepki/4143067",
+        "summary": "Bakan Göktaş, \"(Özgür Özel'e) Ben Universite Libre de Bruxelles (ULB) mezunuyum. Beş yıl boyunca derslere fiilen katıldım, sınavlara girdim ve diplomamı emeğimle aldım. Beş yıllık ..."
       },
       {
-        "title": "Rize'de çay bahçesine insansız hava aracı düştü",
+        "title": "TBMM'de kurulacak \"İzleme Komisyonu\"na üye bildirimi için partilere verilen süre sona erdi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/rizede-cay-bahcesine-insansiz-hava-araci-dustu/4142135",
-        "summary": "Rize'nin Çayeli ilçesindeki bir çay bahçesine insansız hava aracı düştü."
+        "url": "https://www.aa.com.tr/tr/gundem/tbmmde-kurulacak-izleme-komisyonuna-uye-bildirimi-icin-partilere-verilen-sure-sona-erdi-/4143032",
+        "summary": "Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında TBMM'de kurulacak İzleme Komisyonunda görevlendirilecek milletvekillerinin Meclis Başkanlığına bi..."
       },
       {
-        "title": "60 saniyede bugün (29 Kasım 2026)",
+        "title": "60 saniyede bugün (30 Kasım 2026)",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-29-kasim-2026/4142102",
+        "url": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-30-kasim-2026/4142888",
         "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla..."
       }
     ]
