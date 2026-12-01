@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-11-30 16:25:54",
+  "updated_at": "2026-12-01 07:26:58",
   "markets": {
-    "usd_try_kapalicarsi": "50.79 TL",
-    "eur_try_kapalicarsi": "55.55 TL",
+    "usd_try_kapalicarsi": "50.84 TL",
+    "eur_try_kapalicarsi": "55.36 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Army misused emergency contracts for billions in purchases, IG finds",
-    "bullet_1": "Army misused emergency contracts for billions in purchases, IG finds",
-    "bullet_2": "Hackers breach US Air Force flagship Cloud One computing platform",
-    "bullet_3": "A race for lifesaving battlefield drones | Defense News Weekly Full Episode 11.24.26",
+    "red_alert": "SON DAKİKA: ‘Not an accident’: Russian missiles hit Poland as Ukraine’s allies wrap first major postwar force drill",
+    "bullet_1": "‘Not an accident’: Russian missiles hit Poland as Ukraine’s allies wrap first major postwar force drill",
+    "bullet_2": "Majority of listings in Tricare provider directories are inaccurate, watchdog finds",
+    "bullet_3": "‘Congress and the Pentagon must rebuild trust. Our common defense depends on it.’",
     "defense_news": [
       {
-        "title": "Army misused emergency contracts for billions in purchases, IG finds",
+        "title": "‘Not an accident’: Russian missiles hit Poland as Ukraine’s allies wrap first major postwar force drill",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/news/pentagon-congress/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds/",
-        "summary": "A government audit of a special federal contracting authority intended to accelerate the buying process in emergency situations found that the Army had used the special provision f..."
+        "url": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/",
+        "summary": "Poland called the strike a provocation timed to the coalition’s showcase as coalition co-leader France said that the force could deploy “tomorrow if necessary.\""
       },
       {
-        "title": "Hackers breach US Air Force flagship Cloud One computing platform",
+        "title": "Majority of listings in Tricare provider directories are inaccurate, watchdog finds",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
-        "summary": "Hackers have reportedly breached the service's flagship cloud computing platform, in a development that could jeopardize a vast swathe of tactical, personnel and logistics data."
+        "url": "https://www.defensenews.com/news/pentagon-congress/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds/",
+        "summary": "A review of Tricare’s network provider directories found that up to 75% of listings have inaccuracies, a problem that could slow down military personnel and families’ access to med..."
       },
       {
-        "title": "A race for lifesaving battlefield drones | Defense News Weekly Full Episode 11.24.26",
+        "title": "‘Congress and the Pentagon must rebuild trust. Our common defense depends on it.’",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/video/2026/11/27/a-race-for-lifesaving-battlefield-drones-defense-news-weekly-full-episode-11-24-26/",
-        "summary": "While Ukrainian innovators pioneer frontline aerial drone evacuation, DARPA develops AI-assisted robots to find and assess injured troops and civilians. The race to save lives is o..."
+        "url": "https://www.defensenews.com/opinion/2026/11/30/congress-and-the-pentagon-must-rebuild-trust-our-common-defense-depends-on-it/",
+        "summary": "For U.S. national security, crucial is the partnership required between Congress and the Defense Department, Kathleen H. Hicks and William “Mac” Thornberry argue."
       },
       {
-        "title": "Leonardo rolls out first M-346 jet for Italy’s Air Force stunt flying unit",
+        "title": "US blows up Iranian drone in struggle against magnetic mines",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/11/27/leonardo-rolls-out-first-m-346-jet-for-italys-air-force-stunt-flying-unit/",
-        "summary": "The M-346 jets configured for display team flying will be delivered to the Frecce Tricolori team between 2027 and 2028, Leonardo said in a statement."
+        "url": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/",
+        "summary": "A U.S. warplane blew up an Iranian unmanned surface vessel in the Strait of Hormuz with a direct hit yesterday amid hotly contested efforts to clear the vital shipping route of mag..."
       }
     ],
     "geo_news": [
       {
-        "title": "Cumhurbaşkanı Erdoğan'ın \"Daha Adil Bir Dünya Mümkün\" kitabının Özbekçe çevirisi Taşkent'te tanıtıldı",
+        "title": "Siber devriye faaliyetleriyle yasa dışı bahis ve dolandırıcılıkla ilgili 398 internet sitesi engellendi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdoganin-daha-adil-bir-dunya-mumkun-kitabinin-ozbekce-cevirisi-taskentte-tanitildi/4143125",
-        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın \"Daha Adil Bir Dünya Mümkün\" adlı kitabının Özbekçe çevirisi Özbekistan'ın başkenti Taşkent'te tanıtıldı."
+        "url": "https://www.aa.com.tr/tr/gundem/siber-devriye-faaliyetleriyle-yasa-disi-bahis-ve-dolandiricilikla-ilgili-398-internet-sitesi-engellendi/4143499",
+        "summary": "Ankara İl Jandarma Komutanlığınca yürütülen sanal devriye faaliyetleriyle 398 internet sitesine erişim engellendi."
       },
       {
-        "title": "Bakan Göktaş'tan Yeni Parti Genel Başkanı Özel'in açıklamalarına tepki",
+        "title": "Milli Savunma Bakanı Güler, ABD'li mevkidaşı Hegseth ile Pentagon'da görüştü",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bakan-goktastan-yeni-parti-genel-baskani-ozelin-aciklamalarina-tepki/4143067",
-        "summary": "Bakan Göktaş, \"(Özgür Özel'e) Ben Universite Libre de Bruxelles (ULB) mezunuyum. Beş yıl boyunca derslere fiilen katıldım, sınavlara girdim ve diplomamı emeğimle aldım. Beş yıllık ..."
+        "url": "https://www.aa.com.tr/tr/gundem/milli-savunma-bakani-guler-abdli-mevkidasi-hegseth-ile-pentagonda-gorustu/4143374",
+        "summary": "ABD Savunma Bakanı Pete Hegseth ile Pentagon’da bir araya gelen Milli Savunma Bakanı Yaşar Güler, \"Türk-Amerikan savunma ilişkilerinde yeni bir sayfa açmak için tarihi bir fırsata ..."
       },
       {
-        "title": "TBMM'de kurulacak \"İzleme Komisyonu\"na üye bildirimi için partilere verilen süre sona erdi",
+        "title": "Kars ve Kırklareli'nde eğitime kar engeli",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/tbmmde-kurulacak-izleme-komisyonuna-uye-bildirimi-icin-partilere-verilen-sure-sona-erdi-/4143032",
-        "summary": "Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında TBMM'de kurulacak İzleme Komisyonunda görevlendirilecek milletvekillerinin Meclis Başkanlığına bi..."
+        "url": "https://www.aa.com.tr/tr/gundem/kars-ve-kirklarelinde-egitime-kar-engeli/4143287",
+        "summary": "Kars'ta olumsuz hava koşulları nedeniyle taşımalı eğitim kapsamındaki okullarda, Kırklareli'nin Kofçaz ve Vize ilçelerinde ise yoğun kar yağışı nedeniyle eğitime ara verildi."
       },
       {
-        "title": "60 saniyede bugün (30 Kasım 2026)",
+        "title": "Manisa'daki plastik palet fabrikasındaki yangın kontrol altına alındı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-30-kasim-2026/4142888",
-        "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla..."
+        "url": "https://www.aa.com.tr/tr/gundem/manisadaki-plastik-palet-fabrikasindaki-yangin-kontrol-altina-alindi/4143263",
+        "summary": "Manisa'nın Turgutlu ilçesinde plastik palet üreten fabrikanın bahçesinde çıkan yangın ekiplerin müdahalesiyle kontrol altına alındı."
       }
     ]
   }
