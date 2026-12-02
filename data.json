@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-12-01 07:26:58",
+  "updated_at": "2026-12-02 14:15:14",
   "markets": {
     "usd_try_kapalicarsi": "50.84 TL",
-    "eur_try_kapalicarsi": "55.36 TL",
+    "eur_try_kapalicarsi": "55.30 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: ‘Not an accident’: Russian missiles hit Poland as Ukraine’s allies wrap first major postwar force drill",
-    "bullet_1": "‘Not an accident’: Russian missiles hit Poland as Ukraine’s allies wrap first major postwar force drill",
-    "bullet_2": "Majority of listings in Tricare provider directories are inaccurate, watchdog finds",
-    "bullet_3": "‘Congress and the Pentagon must rebuild trust. Our common defense depends on it.’",
+    "red_alert": "SON DAKİKA: How drones and hypersonic missiles are shaping naval radar design",
+    "bullet_1": "How drones and hypersonic missiles are shaping naval radar design",
+    "bullet_2": "New NATO Arctic force launches inaugural drills with Finnish troops",
+    "bullet_3": "US forces respond to unauthorized drone activity at RAF Lakenheath",
     "defense_news": [
       {
-        "title": "‘Not an accident’: Russian missiles hit Poland as Ukraine’s allies wrap first major postwar force drill",
+        "title": "How drones and hypersonic missiles are shaping naval radar design",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/",
-        "summary": "Poland called the strike a provocation timed to the coalition’s showcase as coalition co-leader France said that the force could deploy “tomorrow if necessary.\""
+        "url": "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design/",
+        "summary": "“We can’t afford to lose track of the target for more than five seconds, because after five seconds, even a single second, we don’t know if we’ll be able to find it again,” Marceau..."
       },
       {
-        "title": "Majority of listings in Tricare provider directories are inaccurate, watchdog finds",
+        "title": "New NATO Arctic force launches inaugural drills with Finnish troops",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/news/pentagon-congress/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds/",
-        "summary": "A review of Tricare’s network provider directories found that up to 75% of listings have inaccuracies, a problem that could slow down military personnel and families’ access to med..."
+        "url": "https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
+        "summary": "A new NATO force designed to move quickly from Sweden to defend Finland along its long border with Russia moved out recently for drills in Lapland to test cooperative abilities."
       },
       {
-        "title": "‘Congress and the Pentagon must rebuild trust. Our common defense depends on it.’",
+        "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/opinion/2026/11/30/congress-and-the-pentagon-must-rebuild-trust-our-common-defense-depends-on-it/",
-        "summary": "For U.S. national security, crucial is the partnership required between Congress and the Defense Department, Kathleen H. Hicks and William “Mac” Thornberry argue."
+        "url": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
+        "summary": "U.S. Air Force Security Forces personnel responded to unathorized drone activity last month over RAF Lakenheath."
       },
       {
-        "title": "US blows up Iranian drone in struggle against magnetic mines",
+        "title": "Turkey sells East Libya patrol vessels, raising ruler Haftar’s profile",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/",
-        "summary": "A U.S. warplane blew up an Iranian unmanned surface vessel in the Strait of Hormuz with a direct hit yesterday amid hotly contested efforts to clear the vital shipping route of mag..."
+        "url": "https://www.defensenews.com/global/mideast-africa/2026/12/01/turkey-sells-east-libya-two-patrol-vessels-raising-ruler-haftars-profile/",
+        "summary": "Turkey has strengthened its ties with East Libyan warlord Gen. Khalifa Haftar thanks to the delivery of two naval patrol vessels built by Turkish yard Dearsan."
       }
     ],
     "geo_news": [
       {
-        "title": "Siber devriye faaliyetleriyle yasa dışı bahis ve dolandırıcılıkla ilgili 398 internet sitesi engellendi",
+        "title": "Bakan Memişoğlu: Ülkemizde satılan ilaçların kutu bazında yüzde 92'sini yurt içinde üretiyoruz",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/siber-devriye-faaliyetleriyle-yasa-disi-bahis-ve-dolandiricilikla-ilgili-398-internet-sitesi-engellendi/4143499",
-        "summary": "Ankara İl Jandarma Komutanlığınca yürütülen sanal devriye faaliyetleriyle 398 internet sitesine erişim engellendi."
+        "url": "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-ulkemizde-satilan-ilaclarin-kutu-bazinda-yuzde-92sini-yurt-icinde-uretiyoruz/4145470",
+        "summary": "Sağlık Bakanı Kemal Memişoğlu, \"Bugün ülkemizde satılan ilaçların kutu bazında yüzde 92'sini yurt içinde üretiyor, 185 ülkeye ilaç ihraç ediyoruz. Hedefimiz, etken maddeden aşılara..."
       },
       {
-        "title": "Milli Savunma Bakanı Güler, ABD'li mevkidaşı Hegseth ile Pentagon'da görüştü",
+        "title": "NADMEX Afet Yönetimi Fuarı ve Zirvesi İstanbul'da başladı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/milli-savunma-bakani-guler-abdli-mevkidasi-hegseth-ile-pentagonda-gorustu/4143374",
-        "summary": "ABD Savunma Bakanı Pete Hegseth ile Pentagon’da bir araya gelen Milli Savunma Bakanı Yaşar Güler, \"Türk-Amerikan savunma ilişkilerinde yeni bir sayfa açmak için tarihi bir fırsata ..."
+        "url": "https://www.aa.com.tr/tr/gundem/nadmex-afet-yonetimi-fuari-ve-zirvesi-istanbulda-basladi-/4145547",
+        "summary": "İstanbul'da \"Hayat Değerlidir\" sloganıyla üçüncü kez düzenlenen NADMEX Afet Yönetimi Fuarı ve Zirvesi başladı."
       },
       {
-        "title": "Kars ve Kırklareli'nde eğitime kar engeli",
+        "title": "İçişleri Bakanı Çiftçi'den Nourtani ailesine ilişkin açıklama",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/kars-ve-kirklarelinde-egitime-kar-engeli/4143287",
-        "summary": "Kars'ta olumsuz hava koşulları nedeniyle taşımalı eğitim kapsamındaki okullarda, Kırklareli'nin Kofçaz ve Vize ilçelerinde ise yoğun kar yağışı nedeniyle eğitime ara verildi."
+        "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftciden-nourtani-ailesine-iliskin-aciklama/4145618",
+        "summary": "İçişleri Bakanı Çiftçi, Zonguldak'ta ruhsatsız maden ocağında çalışan ve cesedi 10 Kasım 2023'te ormanlık alanda yanmış halde bulunan Afganistan uyruklu Vezir Muhammed Nourtani'nin..."
       },
       {
-        "title": "Manisa'daki plastik palet fabrikasındaki yangın kontrol altına alındı",
+        "title": "Türk STK'lerden Gazze'de eğitim seferberliği",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/manisadaki-plastik-palet-fabrikasindaki-yangin-kontrol-altina-alindi/4143263",
-        "summary": "Manisa'nın Turgutlu ilçesinde plastik palet üreten fabrikanın bahçesinde çıkan yangın ekiplerin müdahalesiyle kontrol altına alındı."
+        "url": "https://www.aa.com.tr/tr/gundem/turk-stklerden-gazzede-egitim-seferberligi/4145541",
+        "summary": "İsrail'in saldırıları nedeniyle eğitim kurumlarının yüzde 91'inin kullanılamaz hale geldiği ve yüz binlerce çocuğun düzenli eğitimden mahrum kaldığı Gazze'de Türk sivil toplum kuru..."
       }
     ]
   }
