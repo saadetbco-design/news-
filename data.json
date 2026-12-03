@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-12-02 14:15:14",
+  "updated_at": "2026-12-03 18:34:03",
   "markets": {
-    "usd_try_kapalicarsi": "50.84 TL",
-    "eur_try_kapalicarsi": "55.30 TL",
+    "usd_try_kapalicarsi": "50.90 TL",
+    "eur_try_kapalicarsi": "55.21 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: How drones and hypersonic missiles are shaping naval radar design",
-    "bullet_1": "How drones and hypersonic missiles are shaping naval radar design",
-    "bullet_2": "New NATO Arctic force launches inaugural drills with Finnish troops",
-    "bullet_3": "US forces respond to unauthorized drone activity at RAF Lakenheath",
+    "red_alert": "SON DAKİKA: US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
+    "bullet_1": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
+    "bullet_2": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
+    "bullet_3": "How deepening ties between Russian-Chinese submarines could impact the US military",
     "defense_news": [
       {
-        "title": "How drones and hypersonic missiles are shaping naval radar design",
+        "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design/",
-        "summary": "“We can’t afford to lose track of the target for more than five seconds, because after five seconds, even a single second, we don’t know if we’ll be able to find it again,” Marceau..."
+        "url": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
+        "summary": "The Army is putting renewed emphasis on some of its most rudimentary soldiering skills, looking ahead to future battlefields where access to GPS and radio communications may no lon..."
       },
       {
-        "title": "New NATO Arctic force launches inaugural drills with Finnish troops",
+        "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
-        "summary": "A new NATO force designed to move quickly from Sweden to defend Finland along its long border with Russia moved out recently for drills in Lapland to test cooperative abilities."
+        "url": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
+        "summary": "Defense leaders are working to secure legacy hardware amid an agency-wide push to ensure systems can withstand cyber threats."
       },
       {
-        "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
+        "title": "How deepening ties between Russian-Chinese submarines could impact the US military",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
-        "summary": "U.S. Air Force Security Forces personnel responded to unathorized drone activity last month over RAF Lakenheath."
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/",
+        "summary": "Recent submarine exercises suggest China and Russia could work together in a crisis or conflict in the Pacific."
       },
       {
-        "title": "Turkey sells East Libya patrol vessels, raising ruler Haftar’s profile",
+        "title": "US Air Force cloud breach underscores risks ahead of 2027 zero trust deadline",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/mideast-africa/2026/12/01/turkey-sells-east-libya-two-patrol-vessels-raising-ruler-haftars-profile/",
-        "summary": "Turkey has strengthened its ties with East Libyan warlord Gen. Khalifa Haftar thanks to the delivery of two naval patrol vessels built by Turkish yard Dearsan."
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
+        "summary": "The reported data breach of Cloud One, the U.S. Air Force enterprise cloud-computing platform, indicates that zero trust cybersecurity is a moving target, not an end state, experts..."
       }
     ],
     "geo_news": [
       {
-        "title": "Bakan Memişoğlu: Ülkemizde satılan ilaçların kutu bazında yüzde 92'sini yurt içinde üretiyoruz",
+        "title": "Enerjiye ve sosyal güvenliğe ilişkin düzenlemeleri de içeren kanun teklifi, TBMM Genel Kurulunda kabul edildi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-ulkemizde-satilan-ilaclarin-kutu-bazinda-yuzde-92sini-yurt-icinde-uretiyoruz/4145470",
-        "summary": "Sağlık Bakanı Kemal Memişoğlu, \"Bugün ülkemizde satılan ilaçların kutu bazında yüzde 92'sini yurt içinde üretiyor, 185 ülkeye ilaç ihraç ediyoruz. Hedefimiz, etken maddeden aşılara..."
+        "url": "https://www.aa.com.tr/tr/gundem/enerjiye-ve-sosyal-guvenlige-iliskin-duzenlemeleri-de-iceren-kanun-teklifi-tbmm-genel-kurulunda-kabul-edildi-/4147178",
+        "summary": "Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun Teklifi, TBMM Genel Kurulunda ka..."
       },
       {
-        "title": "NADMEX Afet Yönetimi Fuarı ve Zirvesi İstanbul'da başladı",
+        "title": "Dışişleri Bakanlığı, Suudi Arabistan'daki kazada ölen Suriyeli askeri personel için başsağlığı diledi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/nadmex-afet-yonetimi-fuari-ve-zirvesi-istanbulda-basladi-/4145547",
-        "summary": "İstanbul'da \"Hayat Değerlidir\" sloganıyla üçüncü kez düzenlenen NADMEX Afet Yönetimi Fuarı ve Zirvesi başladı."
+        "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-suudi-arabistandaki-kazada-olen-suriyeli-askeri-personel-icin-bassagligi-diledi/4147114",
+        "summary": "Dışişleri Bakanlığı, Suudi Arabistan'da düzenlenen askeri eğitim programı sırasında meydana gelen kazada, Suriye Savunma Bakanlığı mensubu personelin hayatını kaybetmesi nedeniyle ..."
       },
       {
-        "title": "İçişleri Bakanı Çiftçi'den Nourtani ailesine ilişkin açıklama",
+        "title": "İletişim Başkanı Duran, Suriye Türkmen Meclisi Başkanı Mustafa ile görüştü",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftciden-nourtani-ailesine-iliskin-aciklama/4145618",
-        "summary": "İçişleri Bakanı Çiftçi, Zonguldak'ta ruhsatsız maden ocağında çalışan ve cesedi 10 Kasım 2023'te ormanlık alanda yanmış halde bulunan Afganistan uyruklu Vezir Muhammed Nourtani'nin..."
+        "url": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-suriye-turkmen-meclisi-baskani-mustafa-ile-gorustu/4147071",
+        "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Suriye Türkmen Meclisi Başkanı ve Halep Milletvekili Abdurrahman Mustafa ile beraberindeki heyetle görüştü."
       },
       {
-        "title": "Türk STK'lerden Gazze'de eğitim seferberliği",
+        "title": "Bakan Çiftçi, Diyarbakır'da 116 kaymakamla \"Terörsüz Türkiye\" gündemiyle buluşacak",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/turk-stklerden-gazzede-egitim-seferberligi/4145541",
-        "summary": "İsrail'in saldırıları nedeniyle eğitim kurumlarının yüzde 91'inin kullanılamaz hale geldiği ve yüz binlerce çocuğun düzenli eğitimden mahrum kaldığı Gazze'de Türk sivil toplum kuru..."
+        "url": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-diyarbakirda-116-kaymakamla-terorsuz-turkiye-gundemiyle-bulusacak/4147067",
+        "summary": "İçişleri Bakanı Mustafa Çiftçi, \"Terörsüz Türkiye\" süreci kapsamında yarın Diyarbakır'da 28 ilden 116 kaymakamla bir araya gelecek."
       }
     ]
   }
