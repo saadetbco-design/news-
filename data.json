@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 13:58:32",
+  "updated_at": "2026-12-04 23:37:02",
   "markets": {
     "usd_try_kapalicarsi": "50.97 TL",
     "eur_try_kapalicarsi": "55.16 TL",
@@ -9,60 +9,60 @@
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch",
-    "bullet_1": "Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch",
-    "bullet_2": "The PLA super-sizes its weapons displays it at China’s biennial air show",
-    "bullet_3": "NATO to launch counter-drone eastern flank deterrence initiative next year",
+    "red_alert": "SON DAKİKA: US Army to prioritize plug-and-play features in spending on new weapons",
+    "bullet_1": "US Army to prioritize plug-and-play features in spending on new weapons",
+    "bullet_2": "Russia expands military sites near Finland as tensions with Europe mount",
+    "bullet_3": "Austria to extend compulsory military service to 9 months",
     "defense_news": [
       {
-        "title": "Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch",
+        "title": "US Army to prioritize plug-and-play features in spending on new weapons",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/",
-        "summary": "Germany has received its fifth Boeing P-8A Poseidon submarine-hunter aircraft, completing the first batch out of a total of eight aircraft bought in two orders."
+        "url": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
+        "summary": "The U.S. Army acquisition trend follows lessons from the war in Ukraine, where sensors, electronic warfare, precision fires and low-cost drones are putting all forces at risk all t..."
       },
       {
-        "title": "The PLA super-sizes its weapons displays it at China’s biennial air show",
+        "title": "Russia expands military sites near Finland as tensions with Europe mount",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show/",
-        "summary": "China’s armed forces will display an unusually large, advanced arsenal at an international air show next week in an effort to show strength before a domestic audience and foreign g..."
+        "url": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+        "summary": "The construction work, visible at five locations stretching from Russia's Leningrad region to the Arctic, includes new troop housing, equipment storage facilities and expanded trai..."
       },
       {
-        "title": "NATO to launch counter-drone eastern flank deterrence initiative next year",
+        "title": "Austria to extend compulsory military service to 9 months",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
-        "summary": "The alliance’s Eastern Flank Deterrence Initiative is moving toward an initial operational capability for counter-drone operations in 2027."
+        "url": "https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months/",
+        "summary": "Austria will extend compulsory military service from six to nine months after a proposed legislation secured the necessary two-thirds majority needed ahead of the Wednesday vote."
       },
       {
-        "title": "US general discusses peacekeeping force in southern Gaza",
+        "title": "China to display wide array of weapons at air show",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
-        "summary": "A U.S. general said the multinational peacekeeping force is ready to deploy up to 500 troops in the next 60 days to the area controlled by the Israeli military."
+        "url": "https://www.defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show/",
+        "summary": "The Chinese military will debut new systems at its biennial exhibition, from tanks to drones and helicopters."
       }
     ],
     "geo_news": [
       {
-        "title": "\"Tarladan markete fiyat yolculuğu\" soruşturmasında 41 sanık hakkında dava açıldı",
+        "title": "İskilip'te depreme yakalanan madenciler yaşadıklarını anlattı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/tarladan-markete-fiyat-yolculugu-sorusturmasinda-41-sanik-hakkinda-dava-acildi/4147963",
-        "summary": "\"Tarladan markete fiyat yolculuğu\" soruşturmasında, yaş sebze ve meyve piyasasındaki hakim konumlarını kullanarak fiyatları manipüle ettikleri ve fahiş fiyat uygulamasına neden old..."
+        "url": "https://www.aa.com.tr/tr/gundem/iskilipte-depreme-yakalanan-madenciler-yasadiklarini-anlatti/4148460",
+        "summary": "Çorum'un İskilip ilçesindeki bir maden ocağında çalışan madenciler, ilçede dün meydana gelen 5,5 büyüklüğündeki depreme vardiya değişiminde yakalandı."
       },
       {
-        "title": "AK Parti Sözcüsü Çelik'ten \"izleme komisyonu\"nun çalışmalarına başlamasına ilişkin paylaşım",
+        "title": "Türkiye'nin bağımlılıkla mücadelesi 16 ciltlik eserde toplandı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-izleme-komisyonunun-calismalarina-baslamasina-iliskin-paylasim/4147941",
-        "summary": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Çelik, Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında TBMM'de kurulan \"izleme komisyonu\"nun il..."
+        "url": "https://www.aa.com.tr/tr/gundem/turkiyenin-bagimlilikla-mucadelesi-16-ciltlik-eserde-toplandi/4148459",
+        "summary": "Türkiye'nin 81 ilinden 130'u akademisyen olan 400 kişinin görüş ve deneyimlerinden yararlanılarak hazırlanan 16 ciltlik \"Türkiye Bağımlılığı Konuşuyor\" külliyatı, bağımlılıkla müca..."
       },
       {
-        "title": "İstanbul'da 9 bin 30 litre sahte alkol ele geçirilen operasyonda 6 zanlı yakalandı",
+        "title": "Manisa'da apartman bodrumunda çıkan yangında 3 kişi hayatını kaybetti",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/istanbulda-9-bin-30-litre-sahte-alkol-ele-gecirilen-operasyonda-6-zanli-yakalandi/4147921",
-        "summary": "İstanbul'da düzenlenen operasyonda 9 bin 30 litre sahte alkol ele geçirildi, 6 şüpheli gözaltına alındı."
+        "url": "https://www.aa.com.tr/tr/gundem/manisada-apartman-bodrumunda-cikan-yanginda-3-kisi-hayatini-kaybetti/4148444",
+        "summary": "Manisa'nın Akhisar ilçesinde 4 katlı bir apartmanın bodrum katında çıkan yangında 3 kişi yaşamını yitirdi."
       },
       {
-        "title": "Cumhurbaşkanı Erdoğan'dan Hanuka Bayramı mesajı",
+        "title": "Antalya Büyükşehir Belediyesine yönelik soruşturma kapsamında 50 sanığın yargılandığı davada mütalaa sunuldu",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-hanuka-bayrami-mesaji/4147906",
-        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Musevilik inancına sahip vatandaşların Hanuka Bayramı'nı tebrik etti."
+        "url": "https://www.aa.com.tr/tr/gundem/antalya-buyuksehir-belediyesine-yonelik-sorusturma-kapsaminda-50-sanigin-yargilandigi-davada-mutalaa-sunuldu/4148310",
+        "summary": "Antalya Büyükşehir Belediyesine yönelik soruşturma kapsamında haklarında dava açılan, aralarında belediye başkanlığı görevinden uzaklaştırılan Muhittin Böcek'in de bulunduğu 2'si t..."
       }
     ]
   }
