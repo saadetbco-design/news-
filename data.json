@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-12-03 18:34:03",
+  "updated_at": "2026-12-04 13:58:32",
   "markets": {
-    "usd_try_kapalicarsi": "50.90 TL",
-    "eur_try_kapalicarsi": "55.21 TL",
+    "usd_try_kapalicarsi": "50.97 TL",
+    "eur_try_kapalicarsi": "55.16 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
-    "bullet_1": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
-    "bullet_2": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
-    "bullet_3": "How deepening ties between Russian-Chinese submarines could impact the US military",
+    "red_alert": "SON DAKİKA: Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch",
+    "bullet_1": "Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch",
+    "bullet_2": "The PLA super-sizes its weapons displays it at China’s biennial air show",
+    "bullet_3": "NATO to launch counter-drone eastern flank deterrence initiative next year",
     "defense_news": [
       {
-        "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
+        "title": "Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
-        "summary": "The Army is putting renewed emphasis on some of its most rudimentary soldiering skills, looking ahead to future battlefields where access to GPS and radio communications may no lon..."
+        "url": "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/",
+        "summary": "Germany has received its fifth Boeing P-8A Poseidon submarine-hunter aircraft, completing the first batch out of a total of eight aircraft bought in two orders."
       },
       {
-        "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
+        "title": "The PLA super-sizes its weapons displays it at China’s biennial air show",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
-        "summary": "Defense leaders are working to secure legacy hardware amid an agency-wide push to ensure systems can withstand cyber threats."
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show/",
+        "summary": "China’s armed forces will display an unusually large, advanced arsenal at an international air show next week in an effort to show strength before a domestic audience and foreign g..."
       },
       {
-        "title": "How deepening ties between Russian-Chinese submarines could impact the US military",
+        "title": "NATO to launch counter-drone eastern flank deterrence initiative next year",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/",
-        "summary": "Recent submarine exercises suggest China and Russia could work together in a crisis or conflict in the Pacific."
+        "url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
+        "summary": "The alliance’s Eastern Flank Deterrence Initiative is moving toward an initial operational capability for counter-drone operations in 2027."
       },
       {
-        "title": "US Air Force cloud breach underscores risks ahead of 2027 zero trust deadline",
+        "title": "US general discusses peacekeeping force in southern Gaza",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
-        "summary": "The reported data breach of Cloud One, the U.S. Air Force enterprise cloud-computing platform, indicates that zero trust cybersecurity is a moving target, not an end state, experts..."
+        "url": "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
+        "summary": "A U.S. general said the multinational peacekeeping force is ready to deploy up to 500 troops in the next 60 days to the area controlled by the Israeli military."
       }
     ],
     "geo_news": [
       {
-        "title": "Enerjiye ve sosyal güvenliğe ilişkin düzenlemeleri de içeren kanun teklifi, TBMM Genel Kurulunda kabul edildi",
+        "title": "\"Tarladan markete fiyat yolculuğu\" soruşturmasında 41 sanık hakkında dava açıldı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/enerjiye-ve-sosyal-guvenlige-iliskin-duzenlemeleri-de-iceren-kanun-teklifi-tbmm-genel-kurulunda-kabul-edildi-/4147178",
-        "summary": "Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun Teklifi, TBMM Genel Kurulunda ka..."
+        "url": "https://www.aa.com.tr/tr/gundem/tarladan-markete-fiyat-yolculugu-sorusturmasinda-41-sanik-hakkinda-dava-acildi/4147963",
+        "summary": "\"Tarladan markete fiyat yolculuğu\" soruşturmasında, yaş sebze ve meyve piyasasındaki hakim konumlarını kullanarak fiyatları manipüle ettikleri ve fahiş fiyat uygulamasına neden old..."
       },
       {
-        "title": "Dışişleri Bakanlığı, Suudi Arabistan'daki kazada ölen Suriyeli askeri personel için başsağlığı diledi",
+        "title": "AK Parti Sözcüsü Çelik'ten \"izleme komisyonu\"nun çalışmalarına başlamasına ilişkin paylaşım",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-suudi-arabistandaki-kazada-olen-suriyeli-askeri-personel-icin-bassagligi-diledi/4147114",
-        "summary": "Dışişleri Bakanlığı, Suudi Arabistan'da düzenlenen askeri eğitim programı sırasında meydana gelen kazada, Suriye Savunma Bakanlığı mensubu personelin hayatını kaybetmesi nedeniyle ..."
+        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-izleme-komisyonunun-calismalarina-baslamasina-iliskin-paylasim/4147941",
+        "summary": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Çelik, Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında TBMM'de kurulan \"izleme komisyonu\"nun il..."
       },
       {
-        "title": "İletişim Başkanı Duran, Suriye Türkmen Meclisi Başkanı Mustafa ile görüştü",
+        "title": "İstanbul'da 9 bin 30 litre sahte alkol ele geçirilen operasyonda 6 zanlı yakalandı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-suriye-turkmen-meclisi-baskani-mustafa-ile-gorustu/4147071",
-        "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Suriye Türkmen Meclisi Başkanı ve Halep Milletvekili Abdurrahman Mustafa ile beraberindeki heyetle görüştü."
+        "url": "https://www.aa.com.tr/tr/gundem/istanbulda-9-bin-30-litre-sahte-alkol-ele-gecirilen-operasyonda-6-zanli-yakalandi/4147921",
+        "summary": "İstanbul'da düzenlenen operasyonda 9 bin 30 litre sahte alkol ele geçirildi, 6 şüpheli gözaltına alındı."
       },
       {
-        "title": "Bakan Çiftçi, Diyarbakır'da 116 kaymakamla \"Terörsüz Türkiye\" gündemiyle buluşacak",
+        "title": "Cumhurbaşkanı Erdoğan'dan Hanuka Bayramı mesajı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-diyarbakirda-116-kaymakamla-terorsuz-turkiye-gundemiyle-bulusacak/4147067",
-        "summary": "İçişleri Bakanı Mustafa Çiftçi, \"Terörsüz Türkiye\" süreci kapsamında yarın Diyarbakır'da 28 ilden 116 kaymakamla bir araya gelecek."
+        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-hanuka-bayrami-mesaji/4147906",
+        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Musevilik inancına sahip vatandaşların Hanuka Bayramı'nı tebrik etti."
       }
     ]
   }
