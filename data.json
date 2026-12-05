@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-04 23:37:02",
+  "updated_at": "2026-12-05 13:56:31",
   "markets": {
-    "usd_try_kapalicarsi": "50.97 TL",
-    "eur_try_kapalicarsi": "55.16 TL",
+    "usd_try_kapalicarsi": "50.99 TL",
+    "eur_try_kapalicarsi": "55.19 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: US Army to prioritize plug-and-play features in spending on new weapons",
-    "bullet_1": "US Army to prioritize plug-and-play features in spending on new weapons",
-    "bullet_2": "Russia expands military sites near Finland as tensions with Europe mount",
-    "bullet_3": "Austria to extend compulsory military service to 9 months",
+    "red_alert": "SON DAKİKA: US F-16 goes down near Iran, pilot rescued by drone boat",
+    "bullet_1": "US F-16 goes down near Iran, pilot rescued by drone boat",
+    "bullet_2": "US Army to prioritize plug-and-play features in spending on new weapons",
+    "bullet_3": "Russia expands military sites near Finland as tensions with Europe mount",
     "defense_news": [
+      {
+        "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+        "summary": "The aircraft was reportedly taking part in a mission near the contested waterway when it went down."
+      },
       {
         "title": "US Army to prioritize plug-and-play features in spending on new weapons",
         "source": "DEFENSE NEWS",
@@ -31,38 +37,32 @@
         "source": "DEFENSE NEWS",
         "url": "https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months/",
         "summary": "Austria will extend compulsory military service from six to nine months after a proposed legislation secured the necessary two-thirds majority needed ahead of the Wednesday vote."
-      },
-      {
-        "title": "China to display wide array of weapons at air show",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show/",
-        "summary": "The Chinese military will debut new systems at its biennial exhibition, from tanks to drones and helicopters."
       }
     ],
     "geo_news": [
       {
-        "title": "İskilip'te depreme yakalanan madenciler yaşadıklarını anlattı",
+        "title": "Anadolu Otoyolu'nun Bolu Dağı geçişi kışa hazır",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/iskilipte-depreme-yakalanan-madenciler-yasadiklarini-anlatti/4148460",
-        "summary": "Çorum'un İskilip ilçesindeki bir maden ocağında çalışan madenciler, ilçede dün meydana gelen 5,5 büyüklüğündeki depreme vardiya değişiminde yakalandı."
+        "url": "https://www.aa.com.tr/tr/gundem/anadolu-otoyolunun-bolu-dagi-gecisi-kisa-hazir/4148927",
+        "summary": "Anadolu Otoyolu'nun Bolu Dağı geçişinde kış mevsimine yönelik tedbirler alındı."
       },
       {
-        "title": "Türkiye'nin bağımlılıkla mücadelesi 16 ciltlik eserde toplandı",
+        "title": "İçişleri Bakanlığından bazı iller için \"sarı\" kodlu meteorolojik uyarı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/turkiyenin-bagimlilikla-mucadelesi-16-ciltlik-eserde-toplandi/4148459",
-        "summary": "Türkiye'nin 81 ilinden 130'u akademisyen olan 400 kişinin görüş ve deneyimlerinden yararlanılarak hazırlanan 16 ciltlik \"Türkiye Bağımlılığı Konuşuyor\" külliyatı, bağımlılıkla müca..."
+        "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4148915",
+        "summary": "İçişleri Bakanlığı, yarın bazı iller için \"sarı\" kodlu meteorolojik uyarıda bulundu."
       },
       {
-        "title": "Manisa'da apartman bodrumunda çıkan yangında 3 kişi hayatını kaybetti",
+        "title": "İstanbul'da 12 ayrı kurşunlama olayına ilişkin 13 şüpheli yakalandı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/manisada-apartman-bodrumunda-cikan-yanginda-3-kisi-hayatini-kaybetti/4148444",
-        "summary": "Manisa'nın Akhisar ilçesinde 4 katlı bir apartmanın bodrum katında çıkan yangında 3 kişi yaşamını yitirdi."
+        "url": "https://www.aa.com.tr/tr/gundem/istanbulda-12-ayri-kursunlama-olayina-iliskin-13-supheli-yakalandi/4148775",
+        "summary": "İstanbul'da \"yeni nesil silahlı suç örgütleri\"ne yönelik yürütülen soruşturma kapsamında, 12 ayrı kurşunlama olayına karıştıkları belirlenen 18 şüpheliden 13'ü gözaltına alındı."
       },
       {
-        "title": "Antalya Büyükşehir Belediyesine yönelik soruşturma kapsamında 50 sanığın yargılandığı davada mütalaa sunuldu",
+        "title": "İlk kadın milletvekillerinden Satıkadın, Türk kadınına seçme ve seçilme hakkı tanınmasının 92. yılında anıldı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/antalya-buyuksehir-belediyesine-yonelik-sorusturma-kapsaminda-50-sanigin-yargilandigi-davada-mutalaa-sunuldu/4148310",
-        "summary": "Antalya Büyükşehir Belediyesine yönelik soruşturma kapsamında haklarında dava açılan, aralarında belediye başkanlığı görevinden uzaklaştırılan Muhittin Böcek'in de bulunduğu 2'si t..."
+        "url": "https://www.aa.com.tr/tr/gundem/ilk-kadin-milletvekillerinden-satikadin-turk-kadinina-secme-ve-secilme-hakki-taninmasinin-92-yilinda-anildi/4148858",
+        "summary": "Türkiye Büyük Millet Meclisinin (TBMM) ilk kadın milletvekillerinden Satıkadın, Türk kadınına seçme ve seçilme hakkı tanınmasının 92. yıl dönümünde Ankara'nın Kahramankazan ilçesin..."
       }
     ]
   }
