@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-05 22:53:41",
+  "updated_at": "2026-12-06 14:05:45",
   "markets": {
-    "usd_try_kapalicarsi": "50.99 TL",
-    "eur_try_kapalicarsi": "55.19 TL",
+    "usd_try_kapalicarsi": "50.97 TL",
+    "eur_try_kapalicarsi": "55.17 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: US F-16 goes down near Iran, pilot rescued by drone boat",
-    "bullet_1": "US F-16 goes down near Iran, pilot rescued by drone boat",
-    "bullet_2": "US Army to prioritize plug-and-play features in spending on new weapons",
-    "bullet_3": "Russia expands military sites near Finland as tensions with Europe mount",
+    "red_alert": "SON DAKİKA: Nidal Hasan executed by firing squad at Fort Hood",
+    "bullet_1": "Nidal Hasan executed by firing squad at Fort Hood",
+    "bullet_2": "US F-16 goes down near Iran, pilot rescued by drone boat",
+    "bullet_3": "US Army to prioritize plug-and-play features in spending on new weapons",
     "defense_news": [
+      {
+        "title": "Nidal Hasan executed by firing squad at Fort Hood",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/",
+        "summary": "Nidal Hasan, a former U.S. Army major who killed 13 people and injured 32 others during a mass shooting at Fort Hood, Texas, in 2009, was executed by a firing squad made up of 14 U..."
+      },
       {
         "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
         "source": "DEFENSE NEWS",
@@ -31,38 +37,32 @@
         "source": "DEFENSE NEWS",
         "url": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
         "summary": "The construction work, visible at five locations stretching from Russia's Leningrad region to the Arctic, includes new troop housing, equipment storage facilities and expanded trai..."
-      },
-      {
-        "title": "Austria to extend compulsory military service to 9 months",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months/",
-        "summary": "Austria will extend compulsory military service from six to nine months after a proposed legislation secured the necessary two-thirds majority needed ahead of the Wednesday vote."
       }
     ],
     "geo_news": [
       {
-        "title": "Bebeklerde iri göz, göz tansiyonu belirtisi olabilir",
+        "title": "DMM, \"hakim ve savcıların UYAP üzerinden sağlık verilerine erişebileceği\" iddialarını yalanladı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bebeklerde-iri-goz-goz-tansiyonu-belirtisi-olabilir/4149226",
-        "summary": "Türk Oftalmoloji Derneği Glokom Birimi Başkanı Prof. Dr. Tekin Yaşar, bebeklerde normalden büyük göz veya iki göz arasında belirgin asimetri bulunmasının doğuştan glokom (göz tansi..."
+        "url": "https://www.aa.com.tr/tr/gundem/dmm-hakim-ve-savcilarin-uyap-uzerinden-saglik-verilerine-erisebilecegi-iddialarini-yalanladi/4149590",
+        "summary": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), UYAP'ın e-Nabız'la entegrasyonu sonucunda hakim ve savcıların, vatandaşların tüm kişisel sağlık verile..."
       },
       {
-        "title": "Çocuklarda sağlıksız beslenme diyabet riskini artırıyor",
+        "title": "Türkiye, Pakistan'da dün meydana gelen terör saldırısını en güçlü biçimde kınadı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/cocuklarda-sagliksiz-beslenme-diyabet-riskini-artiriyor/4149223",
-        "summary": "Prof. Dr. İsmail Özkaya, işlenmiş gıda tüketimi ve stresin diyabet görülme sıklığını artırdığını belirterek özellikle çocukluk çağında sağlıklı beslenme alışkanlıklarının kazandırı..."
+        "url": "https://www.aa.com.tr/tr/gundem/turkiye-pakistanda-dun-meydana-gelen-teror-saldirisini-en-guclu-bicimde-kinadi/4149576",
+        "summary": "Dışişleri Bakanlığı, Pakistan'ın Belucistan eyaletinde maden çalışanlarının kaldığı kampı hedef alan dünkü terör saldırısını en güçlü biçimde kınadı."
       },
       {
-        "title": "Uzmanından kansızlıkta bilinçsiz demir ilacı kullanımı uyarısı",
+        "title": "Kars'ta atlı kızakçılar mesaiye başladı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/uzmanindan-kansizlikta-bilincsiz-demir-ilaci-kullanimi-uyarisi/4149224",
-        "summary": "Türk Hematoloji Derneği Araştırma Sekreteri Prof. Dr. Ahmet Emre Eşkazan, kansızlığın yalnızca demir eksikliğinden kaynaklanmayabileceğini belirterek, mide ve kalın bağırsak kanser..."
+        "url": "https://www.aa.com.tr/tr/gundem/karsta-atli-kizakcilar-mesaiye-basladi/4149561",
+        "summary": "Türkiye'nin önemli kış turizm merkezlerinden Sarıkamış Kayak Merkezi'nde karın ardından atlı kızakçılar mesaiye başladı."
       },
       {
-        "title": "Bursa Deniz Otobüslerinin yarınki tüm seferleri iptal edildi",
+        "title": "Soğuk ve yağışlı hava bu hafta da etkisini sürdürecek",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bursa-deniz-otobuslerinin-yarinki-tum-seferleri-iptal-edildi/4149222",
-        "summary": "Bursa Büyükşehir Belediyesince İstanbul ile Bursa arasında işletilen Bursa Deniz Otobüslerinin (BUDO) yarınki tüm seferleri olumsuz hava koşulları nedeniyle iptal edildi."
+        "url": "https://www.aa.com.tr/tr/gundem/soguk-ve-yagisli-hava-bu-hafta-da-etkisini-surdurecek/4149496",
+        "summary": "Türkiye genelinde etkili olan soğuk ve yağışlı havanın bu hafta da etkisini sürdürmesi, haftanın ilk gününde İstanbul ve Ankara'da yer yer kar yağışının görülmesi bekleniyor."
       }
     ]
   }
