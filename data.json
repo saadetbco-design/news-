@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-07 16:32:10",
+  "updated_at": "2026-12-08 05:30:06",
   "markets": {
-    "usd_try_kapalicarsi": "50.99 TL",
-    "eur_try_kapalicarsi": "55.18 TL",
+    "usd_try_kapalicarsi": "51.03 TL",
+    "eur_try_kapalicarsi": "55.45 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
-    "bullet_1": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
-    "bullet_2": "Arctic forces prep for high north border defense | Headlines",
-    "bullet_3": "Refining layered drone defense: commanders discuss how to ‘stop the swarm’",
+    "red_alert": "SON DAKİKA: British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
+    "bullet_1": "British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
+    "bullet_2": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
+    "bullet_3": "Arctic forces prep for high north border defense | Headlines",
     "defense_news": [
+      {
+        "title": "British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+        "summary": "The British Royal Navy is to fly a Northrop Grumman Collaborative Combat Aircraft (CCA) from the deck of an aircraft carrier next year as it seeks jet-powered drones to fly alongsi..."
+      },
       {
         "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
         "source": "DEFENSE NEWS",
@@ -31,38 +37,32 @@
         "source": "DEFENSE NEWS",
         "url": "https://www.defensenews.com/news/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/",
         "summary": "Army commanders from a range of disciplines talk through how to best defend from drone swarms in this highlighted panel from AUSA 2026."
-      },
-      {
-        "title": "Tricare provider directories highly inaccurate | MOAA Headlines",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/video/2026/12/07/tricare-provider-directories-highly-inaccurate-moaa-headlines/",
-        "summary": "A GAO report confirmed many service-connected patients’ frustrations, highlighting inaccurate listings in Tricare’s provider directories. That story and more from MOAA."
       }
     ],
     "geo_news": [
       {
-        "title": "Üç ilde eğitime kar engeli",
+        "title": "Başkentin simgelerinden Kuğulu Park'taki havuzun yüzeyi buz tuttu",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/uc-ilde-egitime-kar-engeli/4150741",
-        "summary": "Ardahan genelinde, Ordu'nun 18 ve Bingöl'ün 2 ilçesinde kar yağışı ve olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi."
+        "url": "https://www.aa.com.tr/tr/gundem/baskentin-simgelerinden-kugulu-parktaki-havuzun-yuzeyi-buz-tuttu/4151240",
+        "summary": "Başkentin simge noktalarından Kuğulu Park'ta bulunan havuzun yüzeyi dondu."
       },
       {
-        "title": "Cumhurbaşkanı Erdoğan: Yerli üretime öncelik vererek ülkemizin caydırıcılık kapasitesini ileriye taşımakta kararlıyız",
+        "title": "NASA, Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk görüntüleri yayınladı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-yerli-uretime-oncelik-vererek-ulkemizin-caydiricilik-kapasitesini-ileriye-tasimakta-kararliyiz/4150642",
-        "summary": "Cumhurbaşkanı Erdoğan, \"Önümüzdeki dönemde daha bütüncül bir yaklaşımla yerli üretime öncelik vererek ülkemizin caydırıcılık kapasitesini ileriye taşımakta kararlıyız.\" dedi."
+        "url": "https://www.aa.com.tr/tr/gundem/nasa-nancy-grace-roman-uzay-teleskobunun-elde-ettigi-ilk-goruntuleri-yayinladi/4151239",
+        "summary": "ABD Ulusal Havacılık ve Uzay Dairesi (NASA) \"geniş görüş alanına sahip\" Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk görüntüleri yayınladı."
       },
       {
-        "title": "TDT Genel Sekreteri Azimov, Türk dünyasında akademik hareketliliği artırmayı hedeflediklerini söyledi",
+        "title": "Cumhurbaşkanı Yardımcısı Yılmaz: Türkiye, kritik bir eşiğe geldi, artık farklı bir lige doğru yürür durumda",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/tdt-genel-sekreteri-azimov-turk-dunyasinda-akademik-hareketliligi-artirmayi-hedeflediklerini-soyledi/4150692",
-        "summary": "Türk Devletleri Teşkilatı (TDT) Genel Sekreteri Mirvahid Azimov, Türk dünyasında öğrenci ve akademisyen hareketliliğini sağlayan Orhun Değişim Programı'ndaki katılımcı sayısını 10 ..."
+        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-turkiye-kritik-bir-esige-geldi-artik-farkli-bir-lige-dogru-yurur-durumda/4151232",
+        "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Türkiye, kritik bir eşiğe geldi. Artık farklı bir lige doğru yürür durumda. Türkiye, bu üst ligde kalıcı olmak durumunda. Kalıcı olmasının ..."
       },
       {
-        "title": "AK Parti Genel Başkan Yardımcısı Zorlu: Türk devletleriyle dış ticarette hedefimiz 60 milyar dolar",
+        "title": "Bolu Dağı’nda ağır tonajlı araçların İstanbul istikametine geçişine izin verilmiyor",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-turk-devletleriyle-dis-ticarette-hedefimiz-60-milyar-dolar/4150690",
-        "summary": "AK Parti Genel Başkan Yardımcısı Zorlu, Türkiye'nin Türk devletleriyle dış ticaretinde 60 milyar dolarlık hedefin yüzde 40'ının gerçekleştiğini belirterek orta vadede bu hedefe rah..."
+        "url": "https://www.aa.com.tr/tr/gundem/bolu-dagi-nda-agir-tonajli-araclarin-istanbul-istikametine-gecisine-izin-verilmiyor/4151207",
+        "summary": "D-100 kara yolunun Bolu Dağı kesiminde etkili olan kar yağışı ve buzlanma nedeniyle ağır tonajlı araçların İstanbul istikametine geçişine izin verilmiyor. Bölgede kar kalınlığı 30 ..."
       }
     ]
   }
