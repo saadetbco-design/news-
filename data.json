@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 02:13:44",
+  "updated_at": "2026-12-09 18:36:09",
   "markets": {
     "usd_try_kapalicarsi": "51.08 TL",
     "eur_try_kapalicarsi": "55.48 TL",
@@ -9,60 +9,60 @@
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Washington think tank introduces ‘lighthouse projects’ to reinvigorate US shipbuilding",
-    "bullet_1": "Washington think tank introduces ‘lighthouse projects’ to reinvigorate US shipbuilding",
-    "bullet_2": "US Air Force confirms space weapons testing amid China’s own acceleration",
-    "bullet_3": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
+    "red_alert": "SON DAKİKA: US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
+    "bullet_1": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
+    "bullet_2": "Military acquisition reforms risk keeping old system ‘under a new label,’ GAO says",
+    "bullet_3": "France starts work on ground-launched deep-strike ballistic missile for 2035",
     "defense_news": [
       {
-        "title": "Washington think tank introduces ‘lighthouse projects’ to reinvigorate US shipbuilding",
+        "title": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/2026/12/08/washington-think-tank-introduces-lighthouse-projects-to-reinvigorate-us-shipbuilding/",
-        "summary": "The Atlantic Council's Revitalizing US Shipbuilding Task Force prescribed three main strategies to get the U.S. shipbuilding industry back on track."
+        "url": "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
+        "summary": "Retired Rear Adm. Mark Montgomery told lawmakers the U.S. still hasn’t absorbed Ukraine’s counter-drone lessons, leaving American forces exposed in the Gulf."
       },
       {
-        "title": "US Air Force confirms space weapons testing amid China’s own acceleration",
+        "title": "Military acquisition reforms risk keeping old system ‘under a new label,’ GAO says",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
-        "summary": "Air Force Secretary Troy Meink confirmed that the U.S. began testing weapons in space, arguing the need for access to “probably one of the largest economic zones there is.”"
+        "url": "https://www.defensenews.com/pentagon/2026/12/09/military-acquisition-reforms-risk-keeping-old-system-under-a-new-label-gao-says/",
+        "summary": "The military services’ plans to overhaul an outdated weapons acquisition system may amount to more of the same under a new name, according to the office."
       },
       {
-        "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
+        "title": "France starts work on ground-launched deep-strike ballistic missile for 2035",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/video/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
-        "summary": "Along the Arctic borders, high-altitude flight paths, and the space domain, militaries around the globe are making advancements. Plus: Insight into the U.S.’s layered drone defense..."
+        "url": "https://www.defensenews.com/global/europe/2026/12/09/france-starts-work-on-ground-launched-deep-strike-ballistic-missile-for-2035/",
+        "summary": "France has kicked off a program to develop a ground-launched conventional ballistic missile with a range of 2,500 kilometers (1,553 miles)."
       },
       {
-        "title": "Autonomous Black Hawk navigates, lands without assistance",
+        "title": "US Navy successfully tests new missile launcher to boost NATO’s power at sea",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/",
-        "summary": "The recent demo was a \"significant step\" in the Army's effort to convert existing UH-60L Black Hawks into aircraft that can operate with or without pilots."
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
+        "summary": "The U.S. Navy led a series of successful live-fire tests that saw a RIM-162 Evolved Sea Sparrow Missile shot from a new flexible deck launching system."
       }
     ],
     "geo_news": [
       {
-        "title": "Dışişleri Bakanlığı, Katar'a ait sivil nitelikli ticari bir deniz aracına saldırıyı kınadı",
+        "title": "Bekir Bozdağ'ın vefatına ilişkin paylaşım yapan 69 sosyal medya hesabına erişim engeli",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-katara-ait-sivil-nitelikli-ticari-bir-deniz-aracina-saldiriyi-kinadi/4152473",
-        "summary": "Dışişleri Bakanlığı, Katar'a ait sivil nitelikli ticari bir deniz aracına yönelik saldırıyı kınadı."
+        "url": "https://www.aa.com.tr/tr/gundem/bekir-bozdagin-vefatina-iliskin-paylasim-yapan-69-sosyal-medya-hesabina-erisim-engeli/4153517",
+        "summary": "Bakırköy Cumhuriyet Başsavcılığı, eski Adalet Bakanı ve Şanlıurfa Milletvekili Bekir Bozdağ'ın vefatının ardından sosyal medyada yapılan paylaşımlara ilişkin soruşturma başlatıldığ..."
       },
       {
-        "title": "Dışişleri Bakanlığı, Husilerin Suudi Arabistan'daki saldırılarını en güçlü şekilde kınadı",
+        "title": "Cumhurbaşkanı Erdoğan, Gagauz Özerk Yeri'nde başkanlık seçimini kazanan Stoyanoglo'yu kutladı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-husilerin-suudi-arabistandaki-saldirilarini-en-guclu-sekilde-kinadi/4152435",
-        "summary": "Dışişleri Bakanlığı, Husilerin son dönemde Suudi Arabistan'ın çeşitli bölgelerine gerçekleştirdiği saldırıları en güçlü şekilde kınadı."
+        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-gagauz-ozerk-yerinde-baskanlik-secimini-kazanan-stoyanogloyu-kutladi/4153438",
+        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Moldova Cumhuriyeti'ne bağlı Gagauz Özerk Yeri'nde başkanlık seçimini kazanan Aleksandr Stoyanoglo'yu tebrik etti."
       },
       {
-        "title": "BUDO'nun 8 seferi olumsuz hava koşulları nedeniyle yapılamayacak",
+        "title": "Cumhurbaşkanı Erdoğan'dan Erol Sayan'ın ailesine başsağlığı telefonu",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/budonun-8-seferi-olumsuz-hava-kosullari-nedeniyle-yapilamayacak/4152415",
-        "summary": "Bursa Deniz Otobüslerinin (BUDO) yarınki 8 seferi olumsuz hava şartları nedeniyle iptal edildi."
+        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-erol-sayanin-ailesine-bassagligi-telefonu/4153439",
+        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, hayatını kaybeden Türk sanat müziğinin usta bestekarı Erol Sayan'ın eşi Zeynep Sayan'a başsağlığı diledi."
       },
       {
-        "title": "TBMM'nin, Enerji ve Tabii Kaynaklar ile Milli Savunma bakanlıklarının 2027 yılı bütçeleri kabul edildi",
+        "title": "Bakan Fidan, Gölbaşı Polis Akademisi'nde polis adayları ile bir araya geldi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/tbmmnin-enerji-ve-tabii-kaynaklar-ile-milli-savunma-bakanliklarinin-2027-yili-butceleri-kabul-edildi/4152383",
-        "summary": "TBMM Genel Kurulunda, Meclisin, Enerji ve Tabii Kaynaklar ile Milli Savunma bakanlıklarının 2027 yılı bütçeleri kabul edildi."
+        "url": "https://www.aa.com.tr/tr/gundem/bakan-fidan-golbasi-polis-akademisinde-polis-adaylari-ile-bir-araya-geldi/4153347",
+        "summary": "Dışişleri Bakanı Hakan Fidan, Ankara'daki Gölbaşı Polis Akademisi'nde polis adayları ile bir araya geldi."
       }
     ]
   }
