@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-12-09 18:36:09",
+  "updated_at": "2026-12-10 20:27:18",
   "markets": {
-    "usd_try_kapalicarsi": "51.08 TL",
-    "eur_try_kapalicarsi": "55.48 TL",
+    "usd_try_kapalicarsi": "51.09 TL",
+    "eur_try_kapalicarsi": "55.59 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
-    "bullet_1": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
-    "bullet_2": "Military acquisition reforms risk keeping old system ‘under a new label,’ GAO says",
-    "bullet_3": "France starts work on ground-launched deep-strike ballistic missile for 2035",
+    "red_alert": "SON DAKİKA: Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
+    "bullet_1": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
+    "bullet_2": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
+    "bullet_3": "Zelenskyy ‘not sure’ where Trump stands as House Democrats tease ‘fresh’ Ukraine policy",
     "defense_news": [
       {
-        "title": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
+        "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
-        "summary": "Retired Rear Adm. Mark Montgomery told lawmakers the U.S. still hasn’t absorbed Ukraine’s counter-drone lessons, leaving American forces exposed in the Gulf."
+        "url": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
+        "summary": "Adm. Daryl Caudle announced the formation of the U.S. 9th Fleet, which will oversee ballistic missile submarines, E-6B Mercury aircraft and facilities and bases in charge of commun..."
       },
       {
-        "title": "Military acquisition reforms risk keeping old system ‘under a new label,’ GAO says",
+        "title": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/pentagon/2026/12/09/military-acquisition-reforms-risk-keeping-old-system-under-a-new-label-gao-says/",
-        "summary": "The military services’ plans to overhaul an outdated weapons acquisition system may amount to more of the same under a new name, according to the office."
+        "url": "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+        "summary": "It is the second time in two months that the Air Force has had to restrict access to a major IT program due to cybersecurity concerns."
       },
       {
-        "title": "France starts work on ground-launched deep-strike ballistic missile for 2035",
+        "title": "Zelenskyy ‘not sure’ where Trump stands as House Democrats tease ‘fresh’ Ukraine policy",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/09/france-starts-work-on-ground-launched-deep-strike-ballistic-missile-for-2035/",
-        "summary": "France has kicked off a program to develop a ground-launched conventional ballistic missile with a range of 2,500 kilometers (1,553 miles)."
+        "url": "https://www.defensenews.com/global/europe/2026/12/10/zelenskyy-not-sure-where-trump-stands-as-house-democrats-tease-fresh-ukraine-policy/",
+        "summary": "Zelenskyy accused the U.S. of pressuring Kyiv more than Moscow to end the war."
       },
       {
-        "title": "US Navy successfully tests new missile launcher to boost NATO’s power at sea",
+        "title": "EU agrees new rules to quickly move troops, military kit across Europe",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
-        "summary": "The U.S. Navy led a series of successful live-fire tests that saw a RIM-162 Evolved Sea Sparrow Missile shot from a new flexible deck launching system."
+        "url": "https://www.defensenews.com/global/europe/2026/12/10/eu-agrees-new-rules-to-quickly-move-troops-military-kit-across-europe/",
+        "summary": "European policymakers reached a deal on rules to make it easier to move troops and military equipment across European Union member states, opening the framework to Ukraine and Mold..."
       }
     ],
     "geo_news": [
       {
-        "title": "Bekir Bozdağ'ın vefatına ilişkin paylaşım yapan 69 sosyal medya hesabına erişim engeli",
-        "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bekir-bozdagin-vefatina-iliskin-paylasim-yapan-69-sosyal-medya-hesabina-erisim-engeli/4153517",
-        "summary": "Bakırköy Cumhuriyet Başsavcılığı, eski Adalet Bakanı ve Şanlıurfa Milletvekili Bekir Bozdağ'ın vefatının ardından sosyal medyada yapılan paylaşımlara ilişkin soruşturma başlatıldığ..."
+        "title": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
+        "source": "BBC TÜRKÇE",
+        "url": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss",
+        "summary": "İsrail parlamentosu Knesset'te yapılan güven oylamasını basit çoğunlukla geçen Gadi Eisenkot, Binyamin Netanyahu'yu devirerek İsrail'in yeni başbakanı oldu."
       },
       {
-        "title": "Cumhurbaşkanı Erdoğan, Gagauz Özerk Yeri'nde başkanlık seçimini kazanan Stoyanoglo'yu kutladı",
-        "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-gagauz-ozerk-yerinde-baskanlik-secimini-kazanan-stoyanogloyu-kutladi/4153438",
-        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Moldova Cumhuriyeti'ne bağlı Gagauz Özerk Yeri'nde başkanlık seçimini kazanan Aleksandr Stoyanoglo'yu tebrik etti."
+        "title": "Görevine iade edilen Mardin Belediye Başkanı Ahmet Türk, Bahçeli'ye teşekkür etti",
+        "source": "BBC TÜRKÇE",
+        "url": "https://www.bbc.com/turkce/articles/cjy5xvw41344o?at_medium=RSS&at_campaign=rss",
+        "summary": "İçişleri Bakanlığı, Mardin Büyükşehir Belediye Başkanı Ahmet Türk ve Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine iade edildiğini duyurdu."
       },
       {
-        "title": "Cumhurbaşkanı Erdoğan'dan Erol Sayan'ın ailesine başsağlığı telefonu",
-        "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-erol-sayanin-ailesine-bassagligi-telefonu/4153439",
-        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, hayatını kaybeden Türk sanat müziğinin usta bestekarı Erol Sayan'ın eşi Zeynep Sayan'a başsağlığı diledi."
+        "title": "Putin: Doğu Ukrayna'nın fethi 'kaçınılmaz'",
+        "source": "BBC TÜRKÇE",
+        "url": "https://www.bbc.com/turkce/articles/cklyw8nqp03qo?at_medium=RSS&at_campaign=rss",
+        "summary": "Rusya Devlet Başkanı Vladimir Putin, her yıl düzenlenen ve halkın sorularını yanıtladığı uzun soluklu programda, zafere ulaşana kadar Ukrayna'da savaşa devam edeceğini söyledi."
       },
       {
-        "title": "Bakan Fidan, Gölbaşı Polis Akademisi'nde polis adayları ile bir araya geldi",
-        "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bakan-fidan-golbasi-polis-akademisinde-polis-adaylari-ile-bir-araya-geldi/4153347",
-        "summary": "Dışişleri Bakanı Hakan Fidan, Ankara'daki Gölbaşı Polis Akademisi'nde polis adayları ile bir araya geldi."
+        "title": "NASA'nın Ay Üssü projesi: İtalya'da üretilecek 'astronot evi' hakkında bilinenler",
+        "source": "BBC TÜRKÇE",
+        "url": "https://www.bbc.com/turkce/articles/c9kgm745nvgvo?at_medium=RSS&at_campaign=rss",
+        "summary": "NASA'nın Ay'da kurmayı planladığı, astronotların yaşayıp araştırma yapması ve ileride derin uzay keşiflerine yardımcı olması planlanan Ay Üssü'nde kullanılacak ilk \"evin\" İtalya'da..."
       }
     ]
   }
