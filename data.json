@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-12-10 20:27:18",
+  "updated_at": "2026-12-11 21:36:49",
   "markets": {
-    "usd_try_kapalicarsi": "51.09 TL",
-    "eur_try_kapalicarsi": "55.59 TL",
+    "usd_try_kapalicarsi": "51.17 TL",
+    "eur_try_kapalicarsi": "55.30 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
-    "bullet_1": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
-    "bullet_2": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
-    "bullet_3": "Zelenskyy ‘not sure’ where Trump stands as House Democrats tease ‘fresh’ Ukraine policy",
+    "red_alert": "SON DAKİKA: Adversary drone cooperation expands amid new, higher casualty numbers",
+    "bullet_1": "Adversary drone cooperation expands amid new, higher casualty numbers",
+    "bullet_2": "Troops’ pay raises outlined as Congress debates budget | Headlines",
+    "bullet_3": "Italy weighs sovereignty fallout of Iceye’s bid for Avio; Leonardo to up its stake",
     "defense_news": [
       {
-        "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
+        "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
-        "summary": "Adm. Daryl Caudle announced the formation of the U.S. 9th Fleet, which will oversee ballistic missile submarines, E-6B Mercury aircraft and facilities and bases in charge of commun..."
+        "url": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
+        "summary": "The consequences of growing adversary drone capabilities are proving worse than previously understood, write two think tank directors."
       },
       {
-        "title": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
+        "title": "Troops’ pay raises outlined as Congress debates budget | Headlines",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
-        "summary": "It is the second time in two months that the Air Force has had to restrict access to a major IT program due to cybersecurity concerns."
+        "url": "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines/",
+        "summary": "Lawmakers are poised to finalize the amount of pay increases for service members as the Department of War suffers a setback on an official name change — those and other stories in ..."
       },
       {
-        "title": "Zelenskyy ‘not sure’ where Trump stands as House Democrats tease ‘fresh’ Ukraine policy",
+        "title": "Italy weighs sovereignty fallout of Iceye’s bid for Avio; Leonardo to up its stake",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/10/zelenskyy-not-sure-where-trump-stands-as-house-democrats-tease-fresh-ukraine-policy/",
-        "summary": "Zelenskyy accused the U.S. of pressuring Kyiv more than Moscow to end the war."
+        "url": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/",
+        "summary": "Italy’s state-controlled defense giant Leonardo has announced plans to increase its stake in Italian missile fuel and space firm Avio following moves by a Finnish firm to buy out t..."
       },
       {
-        "title": "EU agrees new rules to quickly move troops, military kit across Europe",
+        "title": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/10/eu-agrees-new-rules-to-quickly-move-troops-military-kit-across-europe/",
-        "summary": "European policymakers reached a deal on rules to make it easier to move troops and military equipment across European Union member states, opening the framework to Ukraine and Mold..."
+        "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+        "summary": "Germany’s parliamentary budget committee cleared several military procurement and development proposals this week, led by a purchase of additional Patriot air defense interceptors ..."
       }
     ],
     "geo_news": [
       {
-        "title": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
-        "source": "BBC TÜRKÇE",
-        "url": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss",
-        "summary": "İsrail parlamentosu Knesset'te yapılan güven oylamasını basit çoğunlukla geçen Gadi Eisenkot, Binyamin Netanyahu'yu devirerek İsrail'in yeni başbakanı oldu."
+        "title": "Somali Meclis Başkanı Nur, Cumhurbaşkanı Erdoğan'a 1916 tarihli Himaye Anlaşması'nı sundu",
+        "source": "AA GÜNDEM",
+        "url": "https://www.aa.com.tr/tr/dunya/somali-meclis-baskani-nur-cumhurbaskani-erdogana-1916-tarihli-himaye-anlasmasini-sundu/4156218",
+        "summary": "Somali Federal Parlamentosu Halk Meclisi Başkanı Nur, Cumhurbaşkanı Recep Tayyip Erdoğan'a Osmanlı Devleti ile Somali'deki Derviş Hareketi arasında 5 Kasım 1916'da imzalanan Himaye..."
       },
       {
-        "title": "Görevine iade edilen Mardin Belediye Başkanı Ahmet Türk, Bahçeli'ye teşekkür etti",
-        "source": "BBC TÜRKÇE",
-        "url": "https://www.bbc.com/turkce/articles/cjy5xvw41344o?at_medium=RSS&at_campaign=rss",
-        "summary": "İçişleri Bakanlığı, Mardin Büyükşehir Belediye Başkanı Ahmet Türk ve Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine iade edildiğini duyurdu."
+        "title": "Bartın'da 3 kişinin öldüğü maden ocağındaki göçükle ilgili bir şüpheli daha tutuklandı",
+        "source": "AA GÜNDEM",
+        "url": "https://www.aa.com.tr/tr/gundem/bartinda-3-kisinin-oldugu-maden-ocagindaki-gocukle-ilgili-bir-supheli-daha-tutuklandi/4156153",
+        "summary": "Bartın'ın Amasra ilçesinde 3 kişinin hayatını kaybettiği, 13 kişinin yaralandığı özel maden ocağındaki parlama ve göçükle ilgili dün tutuklanan 4 işletme sorumlusunun ardından bir ..."
       },
       {
-        "title": "Putin: Doğu Ukrayna'nın fethi 'kaçınılmaz'",
-        "source": "BBC TÜRKÇE",
-        "url": "https://www.bbc.com/turkce/articles/cklyw8nqp03qo?at_medium=RSS&at_campaign=rss",
-        "summary": "Rusya Devlet Başkanı Vladimir Putin, her yıl düzenlenen ve halkın sorularını yanıtladığı uzun soluklu programda, zafere ulaşana kadar Ukrayna'da savaşa devam edeceğini söyledi."
+        "title": "AK Parti Genel Başkanvekili Ala: Devletimizi ve milletimizi geleceğe taşımak için kararlı bir çaba yürütmekteyiz",
+        "source": "AA GÜNDEM",
+        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskanvekili-ala-devletimizi-ve-milletimizi-gelecege-tasimak-icin-kararli-bir-caba-yurutmekteyiz/4156135",
+        "summary": "AK Parti Genel Başkanvekili Ala, \"Çatışma bölgelerine yakınlığın yarattığı bu kırılgan güvenlik ortamında, devletimizi ve milletimizi hem korumak hem de geleceğe taşımak için karar..."
       },
       {
-        "title": "NASA'nın Ay Üssü projesi: İtalya'da üretilecek 'astronot evi' hakkında bilinenler",
-        "source": "BBC TÜRKÇE",
-        "url": "https://www.bbc.com/turkce/articles/c9kgm745nvgvo?at_medium=RSS&at_campaign=rss",
-        "summary": "NASA'nın Ay'da kurmayı planladığı, astronotların yaşayıp araştırma yapması ve ileride derin uzay keşiflerine yardımcı olması planlanan Ay Üssü'nde kullanılacak ilk \"evin\" İtalya'da..."
+        "title": "AK Parti Genel Başkan Yardımcısı Zorlu: Hep birlikte Türk dünyası olduğumuzda aşamayacağımız hiçbir engel yoktur",
+        "source": "AA GÜNDEM",
+        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-hep-birlikte-turk-dunyasi-oldugumuzda-asamayacagimiz-hicbir-engel-yoktur/4156054",
+        "summary": "AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Zorlu, \"Bir olduğumuzda, iri olduğumuzda, diri olduğumuzda, kardeş olduğumuzda ve hep birlikte Türk dünyas..."
       }
     ]
   }
