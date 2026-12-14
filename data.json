@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-12-13 19:38:56",
+  "updated_at": "2026-12-14 21:53:00",
   "markets": {
-    "usd_try_kapalicarsi": "51.23 TL",
-    "eur_try_kapalicarsi": "55.30 TL",
+    "usd_try_kapalicarsi": "51.24 TL",
+    "eur_try_kapalicarsi": "55.28 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Adversary drone cooperation expands amid new, higher casualty numbers",
-    "bullet_1": "Adversary drone cooperation expands amid new, higher casualty numbers",
-    "bullet_2": "Troops’ pay raises outlined as Congress debates budget | Headlines",
-    "bullet_3": "Italy weighs sovereignty fallout of Iceye’s bid for Avio; Leonardo to up its stake",
+    "red_alert": "SON DAKİKA: Government funding bill includes $27B boost for military",
+    "bullet_1": "Government funding bill includes $27B boost for military",
+    "bullet_2": "Stealth jets, robots and combat drones headline splashy Chinese air show",
+    "bullet_3": "Buzz off: US Army wants uniforms to repel insects",
     "defense_news": [
       {
-        "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
+        "title": "Government funding bill includes $27B boost for military",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
-        "summary": "The consequences of growing adversary drone capabilities are proving worse than previously understood, write two think tank directors."
+        "url": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+        "summary": "Legislation signed Friday by Trump to keep the federal government funded includes an additional $27 billion for the DoD for equipment, shipbuilding, cybersecurity and AI."
       },
       {
-        "title": "Troops’ pay raises outlined as Congress debates budget | Headlines",
+        "title": "Stealth jets, robots and combat drones headline splashy Chinese air show",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines/",
-        "summary": "Lawmakers are poised to finalize the amount of pay increases for service members as the Department of War suffers a setback on an official name change — those and other stories in ..."
+        "url": "https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/",
+        "summary": "Little-seen weapons systems, from stealth fighters to collaborative combat aircraft, were front and center at the recent six-day China International Aviation &#38; Aerospace Exhibi..."
       },
       {
-        "title": "Italy weighs sovereignty fallout of Iceye’s bid for Avio; Leonardo to up its stake",
+        "title": "Buzz off: US Army wants uniforms to repel insects",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/",
-        "summary": "Italy’s state-controlled defense giant Leonardo has announced plans to increase its stake in Italian missile fuel and space firm Avio following moves by a Finnish firm to buy out t..."
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
+        "summary": "The U.S. Army is looking for new, insect-repelling materials that can be incorporated into soldiers' existing uniforms."
       },
       {
-        "title": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
+        "title": "Pay increases coming for troops? | Defense News Weekly Full Episode 12.15.26",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
-        "summary": "Germany’s parliamentary budget committee cleared several military procurement and development proposals this week, led by a purchase of additional Patriot air defense interceptors ..."
+        "url": "https://www.defensenews.com/video/2026/12/14/pay-increases-coming-for-troops-defense-news-weekly-full-episode-12-15-26/",
+        "summary": "Congress looks to nail down pay increases for service members amid budget negotiations. Plus, a conversation with the Army Material Command."
       }
     ],
     "geo_news": [
       {
-        "title": "Samsun'un bazı ilçelerinde eğitime 1 gün ara verildi",
+        "title": "ABD Başkanı Trump: Türkiye ile F-35 konusunda bir anlaşmaya vardık diyebiliriz",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/samsunun-bazi-ilcelerinde-egitime-1-gun-ara-verildi/4157676",
-        "summary": "Samsun'un 4 ilçesindeki kar yağışı ile buzlanma nedeniyle 14 Aralık'ta eğitime ara verildi."
+        "url": "https://www.aa.com.tr/tr/gundem/abd-baskani-trump-turkiye-ile-f-35-konusunda-bir-anlasmaya-vardik-diyebiliriz/4159045",
+        "summary": "ABD'nin Miami kentindeki G20 Liderler Zirvesi'nde Cumhurbaşkanı Recep Tayyip Erdoğan'la yaptığı görüşmeyi değerlendiren ABD Başkanı Donald Trump, F-35 savaş uçaklarının satışı konu..."
       },
       {
-        "title": "Muş'ta kapalı yolları açan operatör, çocukların kaydıkları alanın karlı kalması isteğini kırmadı",
+        "title": "Cumhurbaşkanı Erdoğan: Büyümenin adil ve kurallara dayalı ticaret düzeniyle sürdürüleceğine inanıyoruz",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/musta-kapali-yollari-acan-operator-cocuklarin-kaydiklari-alanin-karli-kalmasi-istegini-kirmadi/4157657",
-        "summary": "Muş'un Hasköy ilçesinde iş makinesiyle kapalı köy yollarında çalışma yürüten operatör, karla kaplı bölümde kayan çocukların eğlendikleri alanın karlı kalması isteğini kırmadı."
+        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-buyumenin-adil-ve-kurallara-dayali-ticaret-duzeniyle-surdurulecegine-inaniyoruz/4158813",
+        "summary": "Cumhurbaşkanı Erdoğan, \"Küresel ekonomide bütünleşmeden ziyade içine kapanmanın daha fazla konuşulduğu bir dönemdeyiz. Biz ise büyümenin ancak açık, adil, öngörülebilir ve kurallar..."
       },
       {
-        "title": "Bakan Tekin: Attığımız her adımı eşitliği, adaleti, demokrasiyi, insan haklarını tesis etmek için atıyoruz",
+        "title": "Asgari Ücret Tespit Komisyonu ikinci toplantısını yarın yapacak",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bakan-tekin-attigimiz-her-adimi-esitligi-adaleti-demokrasiyi-insan-haklarini-tesis-etmek-icin-atiyoruz/4157647",
-        "summary": "Milli Eğitim Bakanı Yusuf Tekin, \"Attığımız her adımı bu ülkede eşitliği, adaleti, demokrasiyi, insan haklarını tesis etmek için atıyoruz. Bundan hiçbirinizin endişesi olmasın.\" de..."
+        "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-yarin-yapacak/4158841",
+        "summary": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak asgari ücreti belirleme çalışmaları kapsamında ikinci toplantısını yarın saat 09.00'da yapacak."
       },
       {
-        "title": "Sigara bırakma polikliniklerinde yılın 11 ayında 423 bin 92 muayene yapıldı",
+        "title": "TŞOF Genel Başkanı Yiğiner, APP plakaların ücretsiz değişim kapsamında olmadığını bildirdi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/sigara-birakma-polikliniklerinde-yilin-11-ayinda-423-bin-92-muayene-yapildi/4157644",
-        "summary": "Sağlık Bakanı Kemal Memişoğlu, 2026'nın 11 ayında sigara bırakma polikliniklerinde 423 bin 92 muayene gerçekleştirerek tüm zamanların rekoruna ulaştıklarını bildirdi."
+        "url": "https://www.aa.com.tr/tr/gundem/tsof-genel-baskani-yiginer-app-plakalarin-ucretsiz-degisim-kapsaminda-olmadigini-bildirdi/4158833",
+        "summary": "Türkiye Şoförler ve Otomobilciler Federasyonu (TŞOF) Genel Başkanı Mehmet Yiğiner, ücretsiz plaka değişimi uygulamasının APP (standart dışı) plakaları kapsamadığını, 1 Ocak 2027'de..."
       }
     ]
   }
