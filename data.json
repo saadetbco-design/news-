@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 15:43:38",
+  "updated_at": "2026-12-16 23:17:57",
   "markets": {
     "usd_try_kapalicarsi": "51.27 TL",
     "eur_try_kapalicarsi": "55.15 TL",
@@ -9,60 +9,60 @@
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Zelenskyy says he would be willing to step down if Russia ends the war",
-    "bullet_1": "Zelenskyy says he would be willing to step down if Russia ends the war",
-    "bullet_2": "Pilot program will test firefighting drone aircraft at military bases",
-    "bullet_3": "These robot chefs will take your order now",
+    "red_alert": "SON DAKİKA: Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
+    "bullet_1": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
+    "bullet_2": "US Army sends crewless cargo ship on 90-day logistics trial",
+    "bullet_3": "French lawmakers call to end tank program with Germany, push for domestic tank",
     "defense_news": [
       {
-        "title": "Zelenskyy says he would be willing to step down if Russia ends the war",
+        "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
-        "summary": "Ukrainian President Volodymyr Zelenskiy said he would be willing to step down and not seek re-election if it would end the war with Russia."
+        "url": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+        "summary": "Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the “Elite 8.\""
       },
       {
-        "title": "Pilot program will test firefighting drone aircraft at military bases",
+        "title": "US Army sends crewless cargo ship on 90-day logistics trial",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/",
-        "summary": "At least one military base will be selected next year to test out fighting wildfires with unmanned aircraft, according to a provision in the pending defense budget bill."
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
+        "summary": "The Army sent a cargo ship out to sea without a single crew member on board for a 90-day trial between the continental US and Caribbean and Central American ports."
       },
       {
-        "title": "These robot chefs will take your order now",
+        "title": "French lawmakers call to end tank program with Germany, push for domestic tank",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/video/2026/12/15/these-robot-chefs-will-take-your-order-now/",
-        "summary": "In a bid to serve up fresh, healthy meals to troops who can’t visit a dining facility during regular hours, the Army is turning to technology for a solution."
+        "url": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
+        "summary": "French lawmakers in a report to the National Assembly’s defense committee called for the government to officially end a program with Germany to develop a future ground combat syste..."
       },
       {
-        "title": "Automatic draft registration set to begin",
+        "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin/",
-        "summary": "Automatic registration into the U.S. military draft pool is scheduled by law to begin on Friday for eligible men — but details of the rollout of the process remain unclear."
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
+        "summary": "Jet engine maker GE Aerospace said on Tuesday it would invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio to support advanced engine produ..."
       }
     ],
     "geo_news": [
       {
-        "title": "Emine Erdoğan'dan G20 Liderler Zirvesi'ne ilişkin paylaşım",
+        "title": "Türkiye, İsrail'in Suriye'deki BM saldırısının uluslararası hukuku hiçe sayan bir örnek olduğunu bildirdi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/emine-erdogandan-g20-liderler-zirvesine-iliskin-paylasim/4161670",
-        "summary": "Emine Erdoğan, Miami'deki G20 Liderler Zirvesi'nin dünya barışına, ülkelerin refahına ve gelecek nesillerin huzuruna hizmet etmesi temennisinde bulundu."
+        "url": "https://www.aa.com.tr/tr/gundem/turkiye-israilin-suriyedeki-bm-saldirisinin-uluslararasi-hukuku-hice-sayan-bir-ornek-oldugunu-bildirdi/4162007",
+        "summary": "Dışişleri Bakanlığı, İsrail'in Suriye'deki Birleşmiş Milletler Ateşkes Gözlem Gücü'ne (UNDOF) ait yerleşkeyi hedef alan saldırısının, İsrail’in uluslararası hukuku hiçe sayan eylem..."
       },
       {
-        "title": "Balıkesir'de 4 büyüklüğünde deprem",
+        "title": "Bazı il ve ilçelerde eğitime kar engeli",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/balikesirde-4-buyuklugunde-deprem/4161699",
-        "summary": "Balıkesir'in Sındırgı ilçesinde saat 17.36'da 4 büyüklüğünde deprem meydana geldi."
+        "url": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4161968",
+        "summary": "Kar yağışı nedeniyle bazı il ve ilçelerde eğitime bir gün ara verildi."
       },
       {
-        "title": "Anadolu Ajansının \"Gazze üçlemesi\" TBMM Genel Kurulunda",
+        "title": "Cumhurbaşkanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının 2027 yılı bütçeleri TBMM Genel Kurulunda kabul edildi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/anadolu-ajansinin-gazze-uclemesi-tbmm-genel-kurulunda/4161663",
-        "summary": "AK Parti Balıkesir Milletvekili Canbey ve MHP İzmir Milletvekili Osmanağaoğlu, Anadolu Ajansının \"Kanıt\", \"Tanık\" ve \"Sanık\" kitaplarını, Cumhurbaşkanlığı İletişim Başkanlığı bütçe..."
+        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-ile-calisma-ve-sosyal-guvenlik-bakanliginin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi/4161950",
+        "summary": "TBMM Genel Kurulunda, Cumhurbaşkanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının 2027 yılı bütçeleri kabul edildi."
       },
       {
-        "title": "MHP İzmir Milletvekili Osmanağaoğlu: AA Gazze'nin sesini duyurdu",
+        "title": "TBMM Başkanı Kurtulmuş: İnşallah 'Terörsüz Türkiye' meselesini başarıyla gerçekleştireceğiz ve sonuç alacağız",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/mhp-izmir-milletvekili-osmanagaoglu-aa-gazzenin-sesini-duyurdu/4161650",
-        "summary": "MHP İzmir Milletvekili Tamer Osmanağaoğlu, Anadolu Ajansının (AA) Gazze'nin sesini duyurduğunu belirtti."
+        "url": "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-insallah-terorsuz-turkiye-meselesini-basariyla-gerceklestirecegiz-ve-sonuc-alacagiz/4161927",
+        "summary": "TBMM Başkanı Kurtulmuş, \"İnşallah 'Terörsüz Türkiye' meselesini başarıyla gerçekleştireceğiz, sonuç alacağız ve bu memlekette bir daha asla terör yer bulamayacaktır.\" dedi."
       }
     ]
   }
