@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 00:51:25",
+  "updated_at": "2026-12-16 15:43:38",
   "markets": {
     "usd_try_kapalicarsi": "51.27 TL",
     "eur_try_kapalicarsi": "55.15 TL",
@@ -9,11 +9,17 @@
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Pilot program will test firefighting drone aircraft at military bases",
-    "bullet_1": "Pilot program will test firefighting drone aircraft at military bases",
-    "bullet_2": "These robot chefs will take your order now",
-    "bullet_3": "Automatic draft registration set to begin",
+    "red_alert": "SON DAKİKA: Zelenskyy says he would be willing to step down if Russia ends the war",
+    "bullet_1": "Zelenskyy says he would be willing to step down if Russia ends the war",
+    "bullet_2": "Pilot program will test firefighting drone aircraft at military bases",
+    "bullet_3": "These robot chefs will take your order now",
     "defense_news": [
+      {
+        "title": "Zelenskyy says he would be willing to step down if Russia ends the war",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
+        "summary": "Ukrainian President Volodymyr Zelenskiy said he would be willing to step down and not seek re-election if it would end the war with Russia."
+      },
       {
         "title": "Pilot program will test firefighting drone aircraft at military bases",
         "source": "DEFENSE NEWS",
@@ -31,38 +37,32 @@
         "source": "DEFENSE NEWS",
         "url": "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin/",
         "summary": "Automatic registration into the U.S. military draft pool is scheduled by law to begin on Friday for eligible men — but details of the rollout of the process remain unclear."
-      },
-      {
-        "title": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
-        "summary": "Satellite images show the Chinese-made Wing Loong III drone at the Ethiopian air force’s main air base, suggesting the East African country has become the first known user besides ..."
       }
     ],
     "geo_news": [
       {
-        "title": "Cumhurbaşkanı Erdoğan'dan G20 Liderler Zirvesi'nde yoğun diplomasi trafiği",
+        "title": "Emine Erdoğan'dan G20 Liderler Zirvesi'ne ilişkin paylaşım",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-g20-liderler-zirvesinde-yogun-diplomasi-trafigi/4160651",
-        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Amerika Birleşik Devletleri'nin (ABD) Miami kentinde düzenlenen G20 Liderler Zirvesi kapsamında, ülkeyi ve bölgesel gelişmeleri önceleyen yoğun ..."
+        "url": "https://www.aa.com.tr/tr/gundem/emine-erdogandan-g20-liderler-zirvesine-iliskin-paylasim/4161670",
+        "summary": "Emine Erdoğan, Miami'deki G20 Liderler Zirvesi'nin dünya barışına, ülkelerin refahına ve gelecek nesillerin huzuruna hizmet etmesi temennisinde bulundu."
       },
       {
-        "title": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'nin ardından ABD'den ayrıldı",
+        "title": "Balıkesir'de 4 büyüklüğünde deprem",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesinin-ardindan-abdden-ayrildi/4160631",
-        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Miami'de gerçekleştirilen G20 Liderler Zirvesi'ndeki temaslarının ardından TSİ 00.45'te ABD'den ayrıldı."
+        "url": "https://www.aa.com.tr/tr/gundem/balikesirde-4-buyuklugunde-deprem/4161699",
+        "summary": "Balıkesir'in Sındırgı ilçesinde saat 17.36'da 4 büyüklüğünde deprem meydana geldi."
       },
       {
-        "title": "MHP Genel Başkanı Bahçeli'den AB'nin \"Made in EU\" düzenlemesine ilişkin açıklama",
+        "title": "Anadolu Ajansının \"Gazze üçlemesi\" TBMM Genel Kurulunda",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-abnin-made-in-eu-duzenlemesine-iliskin-aciklama/4160500",
-        "summary": "MHP Genel Başkanı Bahçeli, AB'nin Türk sanayicisinin Avrupa pazarındaki rekabet imkanlarını daraltması halinde Türkiye'nin de mütekabiliyet ilkesiyle kendi pazarını, üreticisini ve..."
+        "url": "https://www.aa.com.tr/tr/gundem/anadolu-ajansinin-gazze-uclemesi-tbmm-genel-kurulunda/4161663",
+        "summary": "AK Parti Balıkesir Milletvekili Canbey ve MHP İzmir Milletvekili Osmanağaoğlu, Anadolu Ajansının \"Kanıt\", \"Tanık\" ve \"Sanık\" kitaplarını, Cumhurbaşkanlığı İletişim Başkanlığı bütçe..."
       },
       {
-        "title": "Cumhurbaşkanı Erdoğan G20 Liderler Zirvesi kapsamında temaslarda bulundu",
+        "title": "MHP İzmir Milletvekili Osmanağaoğlu: AA Gazze'nin sesini duyurdu",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesi-kapsaminda-temaslarda-bulundu/4160491",
-        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD'nin ev sahipliğinde Miami'de düzenlenen G20 Liderler Zirvesi'nde temaslarda bulundu."
+        "url": "https://www.aa.com.tr/tr/gundem/mhp-izmir-milletvekili-osmanagaoglu-aa-gazzenin-sesini-duyurdu/4161650",
+        "summary": "MHP İzmir Milletvekili Tamer Osmanağaoğlu, Anadolu Ajansının (AA) Gazze'nin sesini duyurduğunu belirtti."
       }
     ]
   }
