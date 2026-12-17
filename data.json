@@ -1,19 +1,31 @@
 {
-  "updated_at": "2026-12-16 23:17:57",
+  "updated_at": "2026-12-17 11:21:34",
   "markets": {
-    "usd_try_kapalicarsi": "51.27 TL",
-    "eur_try_kapalicarsi": "55.15 TL",
+    "usd_try_kapalicarsi": "51.31 TL",
+    "eur_try_kapalicarsi": "54.86 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
-    "bullet_1": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
-    "bullet_2": "US Army sends crewless cargo ship on 90-day logistics trial",
-    "bullet_3": "French lawmakers call to end tank program with Germany, push for domestic tank",
+    "red_alert": "SON DAKİKA: Sen. Thom Tillis says he expects defense bill debate ‘through the weekend’",
+    "bullet_1": "Sen. Thom Tillis says he expects defense bill debate ‘through the weekend’",
+    "bullet_2": "Senators prepared to work through weekend as NDAA remains unresolved",
+    "bullet_3": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
     "defense_news": [
+      {
+        "title": "Sen. Thom Tillis says he expects defense bill debate ‘through the weekend’",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/video/2026/12/16/sen-thom-tillis-says-he-expects-defense-bill-debate-through-the-weekend/",
+        "summary": "Veteran Sen. Thom Tillis, R-N.C., said lawmakers will extend their session to talk through major bills, including the National Defense Authorization Act."
+      },
+      {
+        "title": "Senators prepared to work through weekend as NDAA remains unresolved",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
+        "summary": "Passage of the annual defense budget bill hinges on language that limits funding for the Iran war, Hill staffers said."
+      },
       {
         "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
         "source": "DEFENSE NEWS",
@@ -25,44 +37,32 @@
         "source": "DEFENSE NEWS",
         "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
         "summary": "The Army sent a cargo ship out to sea without a single crew member on board for a 90-day trial between the continental US and Caribbean and Central American ports."
-      },
-      {
-        "title": "French lawmakers call to end tank program with Germany, push for domestic tank",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
-        "summary": "French lawmakers in a report to the National Assembly’s defense committee called for the government to officially end a program with Germany to develop a future ground combat syste..."
-      },
-      {
-        "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
-        "summary": "Jet engine maker GE Aerospace said on Tuesday it would invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio to support advanced engine produ..."
       }
     ],
     "geo_news": [
       {
-        "title": "Türkiye, İsrail'in Suriye'deki BM saldırısının uluslararası hukuku hiçe sayan bir örnek olduğunu bildirdi",
+        "title": "TRT \"Uluslararası Çocuk Medyası Zirvesi\" düzenledi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/turkiye-israilin-suriyedeki-bm-saldirisinin-uluslararasi-hukuku-hice-sayan-bir-ornek-oldugunu-bildirdi/4162007",
-        "summary": "Dışişleri Bakanlığı, İsrail'in Suriye'deki Birleşmiş Milletler Ateşkes Gözlem Gücü'ne (UNDOF) ait yerleşkeyi hedef alan saldırısının, İsrail’in uluslararası hukuku hiçe sayan eylem..."
+        "url": "https://www.aa.com.tr/tr/gundem/trt-uluslararasi-cocuk-medyasi-zirvesi-duzenledi/4162545",
+        "summary": "Türkiye Radyo Televizyon Kurumu (TRT) Genel Müdürü Mehmet Zahid Sobacı, \"Dijital çağda yapmamız gereken, çocukların dijital bağışıklığını güçlendirmektir. Bunun yolu da temiz ve gü..."
       },
       {
-        "title": "Bazı il ve ilçelerde eğitime kar engeli",
+        "title": "Ağrı'da sağlık çalışanları evde bakım hastalarına ulaşmak için karlı dağları aşıyor",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4161968",
-        "summary": "Kar yağışı nedeniyle bazı il ve ilçelerde eğitime bir gün ara verildi."
+        "url": "https://www.aa.com.tr/tr/gundem/agrida-saglik-calisanlari-evde-bakim-hastalarina-ulasmak-icin-karli-daglari-asiyor/4162611",
+        "summary": "Ağrı'da sağlık çalışanları, kışın etkisini artırdığı köylerde evde bakım hizmetine ihtiyaç duyan hastalara ulaşmak için karlı dağları ve yolları aşıyor."
       },
       {
-        "title": "Cumhurbaşkanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının 2027 yılı bütçeleri TBMM Genel Kurulunda kabul edildi",
+        "title": "Ankara-Kırıkkale-Delice Otoyolu Projesi'nde gerçekleşme oranı yüzde 67'ye ulaştı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-ile-calisma-ve-sosyal-guvenlik-bakanliginin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi/4161950",
-        "summary": "TBMM Genel Kurulunda, Cumhurbaşkanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının 2027 yılı bütçeleri kabul edildi."
+        "url": "https://www.aa.com.tr/tr/gundem/ankara-kirikkale-delice-otoyolu-projesinde-gerceklesme-orani-yuzde-67ye-ulasti/4162527",
+        "summary": "Ulaştırma ve Altyapı Bakanı Uraloğlu, 42 ilin batıya açılan kapısı konumunda bulunan Kırıkkale'de kara yolu yatırımlarının devam ettiğini belirterek, Ankara-Kırıkkale-Delice Otoyol..."
       },
       {
-        "title": "TBMM Başkanı Kurtulmuş: İnşallah 'Terörsüz Türkiye' meselesini başarıyla gerçekleştireceğiz ve sonuç alacağız",
+        "title": "Sivas'ın Karadeniz'e açılan kapısı Geminbeli Tüneli'nde sona gelindi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-insallah-terorsuz-turkiye-meselesini-basariyla-gerceklestirecegiz-ve-sonuc-alacagiz/4161927",
-        "summary": "TBMM Başkanı Kurtulmuş, \"İnşallah 'Terörsüz Türkiye' meselesini başarıyla gerçekleştireceğiz, sonuç alacağız ve bu memlekette bir daha asla terör yer bulamayacaktır.\" dedi."
+        "url": "https://www.aa.com.tr/tr/gundem/sivasin-karadenize-acilan-kapisi-geminbeli-tunelinde-sona-gelindi-/4162277",
+        "summary": "Sivas'ın Zara ile Suşehri ilçeleri arasında bulunan, Karadeniz ve İç Anadolu bölgeleri arasındaki ulaşımı daha güvenli ve konforlu hale getirmesi beklenen Geminbeli Tüneli açılışa ..."
       }
     ]
   }
