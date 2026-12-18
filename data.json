@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 10:53:42",
+  "updated_at": "2026-12-18 20:54:28",
   "markets": {
     "usd_try_kapalicarsi": "51.39 TL",
     "eur_try_kapalicarsi": "55.06 TL",
@@ -9,60 +9,60 @@
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
-    "bullet_1": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
-    "bullet_2": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
-    "bullet_3": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
+    "red_alert": "SON DAKİKA: Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+    "bullet_1": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+    "bullet_2": "Ukraine unveils rifle sight that lets soldiers see around corners",
+    "bullet_3": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
     "defense_news": [
       {
-        "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+        "title": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
-        "summary": "Senator Thom Tillis slammed the specially designated envoys attempting to broker peace between Russia and Ukraine for declining to say Russia illegally invaded Ukraine."
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+        "summary": "The deal comes amid Germany's latest $22.16B defense initiative as the nation continues its push to become Europe’s strongest military by 2039."
       },
       {
-        "title": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
+        "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
-        "summary": "Sen. Thom Tillis, R-N.C., said the rejected nomination of Gen. Christopher LaNeve for Army chief of staff amounts to a \"vote of no confidence\" in Defense Secretary Pete Hegseth."
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
+        "summary": "A weapons project backed by Ukraine’s Ministry of Defense unveiled a new smart sighting system this week."
       },
       {
-        "title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
+        "title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
-        "summary": "The European Union’s flagship defense research and development fund plans to allocate €1 billion (US$1.1 billion) in 2027 for projects that include an electromagnetic railgun and h..."
+        "url": "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/",
+        "summary": "Outgoing Sen. Thom Tillis, R-N.C., upbraids President Trump for offering Russian President Vladimir Putin anything but ‘disdain’ for the invasion of Ukraine."
       },
       {
-        "title": "First squadron to shoot down Japanese plane in WWII resurrected for F-35 training",
+        "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training/",
-        "summary": "The 47th Fighter Squadron, whose legacy was born out of the skies of Pearl Harbor on Dec. 7, 1941, is once again taking flight."
+        "url": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
+        "summary": "Italian shipyard Fincantieri and defense firm Leonardo will team to design and build up to two new spy ships for the Italian navy in a deal worth an estimated €1.1 billion ($1.2 bi..."
       }
     ],
     "geo_news": [
       {
-        "title": "DOA sistemiyle 6 ayda yaklaşık 1 milyar 200 milyon ambalaj toplandı",
+        "title": "Dışişleri Bakanı Hakan Fidan, Berlin'de bölgesel ve küresel krizlere karşı ortak diplomasi vurgusu yaptı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/doa-sistemiyle-6-ayda-yaklasik-1-milyar-200-milyon-ambalaj-toplandi/4163638",
-        "summary": "Depozitosu Olan Ambalajlar (DOA) sistemiyle 1 Temmuz 2026'da başlayan ulusal entegrasyon döneminde pilot uygulamalar dahil olmak üzere bugüne kadar 1 milyar 200 milyonun üzerinde i..."
+        "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-hakan-fidan-berlinde-bolgesel-ve-kuresel-krizlere-karsi-ortak-diplomasi-vurgusu-yapti/4164271",
+        "summary": "Dışişleri Bakanı Hakan Fidan, Bölgesel Dörtlü (R4) ve Avrupa Dörtlüsü (E4) dışişleri bakanları toplantılarında Ukrayna'daki savaş, İran'la yürütülen müzakereler ve Gazze'deki geliş..."
       },
       {
-        "title": "Türkiye'nin F-35 teminine ilişkin yol haritası",
+        "title": "Dışişleri Bakanı Fidan, Türkiye'nin sınamalar karşısında yapıcı ve öncü rolünü sürdüreceğini bildirdi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/turkiyenin-f-35-teminine-iliskin-yol-haritasi/4163589",
-        "summary": "Türkiye'nin F-35 programına dönüşü ve CAATSA yaptırımlarının kaldırılmasına yönelik yol haritası kapsamında, 5 ana aşamanın tamamlanmasının ardından ABD mevzuatındaki şartların kar..."
+        "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-turkiyenin-sinamalar-karsisinda-yapici-ve-oncu-rolunu-surdurecegini-bildirdi/4164252",
+        "summary": "Dışişleri Bakanı Hakan Fidan, Ankara'nın ortak sınamalar karşısında somut işbirliğinin geliştirilmesi için yapıcı ve öncü rolünü kararlılıkla sürdüreceğini bildirdi."
       },
       {
-        "title": "Sokak kedileri için başlayan tartışma 15 kilogram mamayla tatlıya bağlandı",
+        "title": "Başkentin simgelerinden Atakule, Katar Milli Günü'ne özel ışıklandırıldı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/sokak-kedileri-icin-baslayan-tartisma-15-kilogram-mamayla-tatliya-baglandi/4163585",
-        "summary": "Maltepe'de sokak kedilerini beslemek için bırakılan mamalar nedeniyle iki kişi arasında çıkan ve yargıya taşınan tartışma, 15 kilogram kedi maması karşılığında sağlanan uzlaşmayla ..."
+        "url": "https://www.aa.com.tr/tr/gundem/baskentin-simgelerinden-atakule-katar-milli-gunune-ozel-isiklandirildi/4164187",
+        "summary": "Başkentin simgelerinden Atakule, Katar Milli Günü dolayısıyla Katar bayrağının renklerine büründü."
       },
       {
-        "title": "Çeyrek asırdır görüşemeyen 100 ve 88 yaşındaki kardeşler ambulans desteğiyle kavuştu",
+        "title": "Ankara'daki yasa dışı bahis soruşturmasında 25 şüpheli tutuklandı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/ceyrek-asirdir-gorusemeyen-100-ve-88-yasindaki-kardesler-ambulans-destegiyle-kavustu/4163476",
-        "summary": "Sağlık sorunları nedeniyle 25 yıldır görüşemeyen 100 yaşındaki Rasim Aydın Uzunoğlu ile 88 yaşındaki kız kardeşi Fikriye Koca, İstanbul İl Sağlık Müdürlüğü ekiplerinin ambulans des..."
+        "url": "https://www.aa.com.tr/tr/gundem/ankaradaki-yasa-disi-bahis-sorusturmasinda-25-supheli-tutuklandi/4164188",
+        "summary": "Ankara Cumhuriyet Başsavcılığınca yürütülen yasa dışı bahis soruşturmasında 25 zanlı tutuklandı."
       }
     ]
   }
