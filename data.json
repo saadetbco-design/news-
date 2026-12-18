@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-17 20:53:07",
+  "updated_at": "2026-12-18 10:53:42",
   "markets": {
-    "usd_try_kapalicarsi": "51.31 TL",
-    "eur_try_kapalicarsi": "54.86 TL",
+    "usd_try_kapalicarsi": "51.39 TL",
+    "eur_try_kapalicarsi": "55.06 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
-    "bullet_1": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
-    "bullet_2": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
-    "bullet_3": "First squadron to shoot down Japanese plane in WWII resurrected for F-35 training",
+    "red_alert": "SON DAKİKA: GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+    "bullet_1": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+    "bullet_2": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
+    "bullet_3": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
     "defense_news": [
+      {
+        "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
+        "summary": "Senator Thom Tillis slammed the specially designated envoys attempting to broker peace between Russia and Ukraine for declining to say Russia illegally invaded Ukraine."
+      },
       {
         "title": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
         "source": "DEFENSE NEWS",
@@ -31,38 +37,32 @@
         "source": "DEFENSE NEWS",
         "url": "https://www.defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training/",
         "summary": "The 47th Fighter Squadron, whose legacy was born out of the skies of Pearl Harbor on Dec. 7, 1941, is once again taking flight."
-      },
-      {
-        "title": "Congress passes sweeping veterans benefits bill",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/",
-        "summary": "The House passed the Major Richard Star Take Care of America’s Veterans Act with a vote of 372-51, clearing the measure for President Trump’s signature."
       }
     ],
     "geo_news": [
       {
-        "title": "Sağlık Bakanı Memişoğlu: Bütün toplumun sağlıklı kalma çabasına ihtiyacımız var",
+        "title": "DOA sistemiyle 6 ayda yaklaşık 1 milyar 200 milyon ambalaj toplandı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/saglik-bakani-memisoglu-butun-toplumun-saglikli-kalma-cabasina-ihtiyacimiz-var/4163088",
-        "summary": "Sağlık Bakanı Kemal Memişoğlu, \"Sadece Sağlık Bakanlığının veya birkaç kişinin çabasına değil, bütün toplumun sağlıklı kalma çabasına ihtiyacımız var.\" ifadesini kullandı."
+        "url": "https://www.aa.com.tr/tr/gundem/doa-sistemiyle-6-ayda-yaklasik-1-milyar-200-milyon-ambalaj-toplandi/4163638",
+        "summary": "Depozitosu Olan Ambalajlar (DOA) sistemiyle 1 Temmuz 2026'da başlayan ulusal entegrasyon döneminde pilot uygulamalar dahil olmak üzere bugüne kadar 1 milyar 200 milyonun üzerinde i..."
       },
       {
-        "title": "MSB, Fırtına Obüsü'nün ateşleme görüntüsünü paylaştı",
+        "title": "Türkiye'nin F-35 teminine ilişkin yol haritası",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/msb-firtina-obusunun-atesleme-goruntusunu-paylasti/4163009",
-        "summary": "Milli Savunma Bakanlığı (MSB), Fırtına Obüsü'nün ateşleme görüntüsünü paylaştı."
+        "url": "https://www.aa.com.tr/tr/gundem/turkiyenin-f-35-teminine-iliskin-yol-haritasi/4163589",
+        "summary": "Türkiye'nin F-35 programına dönüşü ve CAATSA yaptırımlarının kaldırılmasına yönelik yol haritası kapsamında, 5 ana aşamanın tamamlanmasının ardından ABD mevzuatındaki şartların kar..."
       },
       {
-        "title": "Cumhurbaşkanı Erdoğan'dan \"Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü\" mesajı",
+        "title": "Sokak kedileri için başlayan tartışma 15 kilogram mamayla tatlıya bağlandı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji/4163074",
-        "summary": "Cumhurbaşkanı Erdoğan mesajında, \"Bugün bizlere düşen vazife, Hazreti Mevlana'nın asırlara ışık tutan hikmetini yalnızca anmak değil, onun öğütlerini hayatımıza, toplumsal ilişkile..."
+        "url": "https://www.aa.com.tr/tr/gundem/sokak-kedileri-icin-baslayan-tartisma-15-kilogram-mamayla-tatliya-baglandi/4163585",
+        "summary": "Maltepe'de sokak kedilerini beslemek için bırakılan mamalar nedeniyle iki kişi arasında çıkan ve yargıya taşınan tartışma, 15 kilogram kedi maması karşılığında sağlanan uzlaşmayla ..."
       },
       {
-        "title": "İstanbul'da aylık öğrenci abonman ücreti 200 liraya düşürüldü",
+        "title": "Çeyrek asırdır görüşemeyen 100 ve 88 yaşındaki kardeşler ambulans desteğiyle kavuştu",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/istanbulda-aylik-ogrenci-abonman-ucreti-200-liraya-dusuruldu-/4163065",
-        "summary": "İstanbul Büyükşehir Belediyesi (İBB) Meclisinde, toplu ulaşımda kullanılan aylık öğrenci abonman ücretinin 653 liradan 200 liraya düşürülmesi kararlaştırıldı."
+        "url": "https://www.aa.com.tr/tr/gundem/ceyrek-asirdir-gorusemeyen-100-ve-88-yasindaki-kardesler-ambulans-destegiyle-kavustu/4163476",
+        "summary": "Sağlık sorunları nedeniyle 25 yıldır görüşemeyen 100 yaşındaki Rasim Aydın Uzunoğlu ile 88 yaşındaki kız kardeşi Fikriye Koca, İstanbul İl Sağlık Müdürlüğü ekiplerinin ambulans des..."
       }
     ]
   }
