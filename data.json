@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19 19:59:59",
+  "updated_at": "2026-12-20 10:30:45",
   "markets": {
-    "usd_try_kapalicarsi": "51.40 TL",
-    "eur_try_kapalicarsi": "54.95 TL",
+    "usd_try_kapalicarsi": "51.39 TL",
+    "eur_try_kapalicarsi": "54.92 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
@@ -41,28 +41,28 @@
     ],
     "geo_news": [
       {
-        "title": "\"4. Aile Çalıştayı\" sonuç bildirgesi açıklandı",
+        "title": "Van'daki 5,7'lik deprem, Türkiye'de bu yıl şimdiye kadar kaydedilen en büyük deprem oldu",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/4-aile-calistayi-sonuc-bildirgesi-aciklandi/4164730",
-        "summary": "İstanbul Aile Vakfı tarafından Büyük Aile Platformu ve Marmara Üniversitesi işbirliğiyle düzenlenen \"4. Aile Çalıştayı\"nın sonuç bildirgesi açıklandı."
+        "url": "https://www.aa.com.tr/tr/gundem/vandaki-5-7lik-deprem-turkiyede-bu-yil-simdiye-kadar-kaydedilen-en-buyuk-deprem-oldu/4165035",
+        "summary": "Gazi Üniversitesi Mühendislik Fakültesi Öğretim Üyesi ve Afet Yönetimi Uzmanı Doç. Dr. Bülent Özmen, Van'ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremin, bu yıl Tür..."
       },
       {
-        "title": "Elektronik Yabancı Dil Sınavı sonuçları açıklandı",
+        "title": "Türkiye'de en düşük hava sıcaklığı son 10 günün 8'inde Ardahan Göle'de ölçüldü",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/elektronik-yabanci-dil-sinavi-sonuclari-aciklandi/4164687",
-        "summary": "Elektronik Yabancı Dil Sınavı (e-YDS 2026/12) sonuçları açıklandı."
+        "url": "https://www.aa.com.tr/tr/gundem/turkiyede-en-dusuk-hava-sicakligi-son-10-gunun-8inde-ardahan-golede-olculdu/4165032",
+        "summary": "Türkiye'de son 10 günün 8'inde en düşük hava sıcaklığı Ardahan'ın Göle ilçesinde ölçüldü."
       },
       {
-        "title": "Dışişleri Bakanı Fidan, 17. Büyükelçiler Konferansı'nda katılımcılara hitap etti",
+        "title": "Kan bağışında mevsimsel düşüşe karşı düzenli bağış uyarısı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-17-buyukelciler-konferansinda-katilimcilara-hitap-etti/4164654",
-        "summary": "Dışişleri Bakanı Hakan Fidan, Antalya'da düzenlenen 17. Büyükelçiler Konferansı'nda genel değerlendirme toplantısında hitapta bulundu."
+        "url": "https://www.aa.com.tr/tr/gundem/kan-bagisinda-mevsimsel-dususe-karsi-duzenli-bagis-uyarisi/4165030",
+        "summary": "Türk Kızılay Batı Akdeniz Bölge Kan Merkezi Müdürü Tufan Ertop, \"Özellikle mevsimsel soğuk ya da çok sıcak aylarda bağışlarda düşüşler yaşanabiliyor. Stokları canlı tutabilmek adın..."
       },
       {
-        "title": "Palandöken Kayak Merkezi'nde hafta sonu yoğunluğu yaşanıyor",
+        "title": "Kasımda en düşük sıcaklık Ardahan'da, en yüksek sıcaklık Ordu'da ölçüldü",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/palandoken-kayak-merkezinde-hafta-sonu-yogunlugu-yasaniyor/4164634",
-        "summary": "Palandöken Kayak Merkezi, hafta sonunda çok sayıda ziyaretçiye ev sahipliği yapıyor."
+        "url": "https://www.aa.com.tr/tr/gundem/kasimda-en-dusuk-sicaklik-ardahanda-en-yuksek-sicaklik-orduda-olculdu/4165025",
+        "summary": "Kasımda en düşük sıcaklık sıfırın altında 15,6 dereceyle Ardahan'da, en yüksek sıcaklık ise 29,1 dereceyle Ordu'da ölçüldü."
       }
     ]
   }
