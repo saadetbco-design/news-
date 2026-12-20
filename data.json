@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 10:30:45",
+  "updated_at": "2026-12-20 20:22:30",
   "markets": {
     "usd_try_kapalicarsi": "51.39 TL",
     "eur_try_kapalicarsi": "54.92 TL",
@@ -41,28 +41,28 @@
     ],
     "geo_news": [
       {
-        "title": "Van'daki 5,7'lik deprem, Türkiye'de bu yıl şimdiye kadar kaydedilen en büyük deprem oldu",
+        "title": "Dağda mahsur kalan 3 genci kurtarma çalışması başlatıldı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/vandaki-5-7lik-deprem-turkiyede-bu-yil-simdiye-kadar-kaydedilen-en-buyuk-deprem-oldu/4165035",
-        "summary": "Gazi Üniversitesi Mühendislik Fakültesi Öğretim Üyesi ve Afet Yönetimi Uzmanı Doç. Dr. Bülent Özmen, Van'ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremin, bu yıl Tür..."
+        "url": "https://www.aa.com.tr/tr/gundem/dagda-mahsur-kalan-3-genci-kurtarma-calismasi-baslatildi/4165390",
+        "summary": "Burdur'da dağda mahsur kalan 3 genci kurtarma çalışması başlatıldı."
       },
       {
-        "title": "Türkiye'de en düşük hava sıcaklığı son 10 günün 8'inde Ardahan Göle'de ölçüldü",
+        "title": "İkizlerden biri Kayseri semalarındaki helikopter ambulansta biri hastanede dünyaya geldi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/turkiyede-en-dusuk-hava-sicakligi-son-10-gunun-8inde-ardahan-golede-olculdu/4165032",
-        "summary": "Türkiye'de son 10 günün 8'inde en düşük hava sıcaklığı Ardahan'ın Göle ilçesinde ölçüldü."
+        "url": "https://www.aa.com.tr/tr/gundem/ikizlerden-biri-kayseri-semalarindaki-helikopter-ambulansta-biri-hastanede-dunyaya-geldi/4165359",
+        "summary": "Sağlık Bakanı Kemal Memişoğlu, ikizlere 36 haftalık hamile kadının doğumunun hastaneye nakledildiği helikopter ambulansta başladığını, ilk bebeğin burada doğduğunu bildirdi."
       },
       {
-        "title": "Kan bağışında mevsimsel düşüşe karşı düzenli bağış uyarısı",
+        "title": "DMM'den \"Türk F-16'ları Somali federal güçlerini yanlışlıkla bombaladı\" iddialarına yalanlama",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/kan-bagisinda-mevsimsel-dususe-karsi-duzenli-bagis-uyarisi/4165030",
-        "summary": "Türk Kızılay Batı Akdeniz Bölge Kan Merkezi Müdürü Tufan Ertop, \"Özellikle mevsimsel soğuk ya da çok sıcak aylarda bağışlarda düşüşler yaşanabiliyor. Stokları canlı tutabilmek adın..."
+        "url": "https://www.aa.com.tr/tr/gundem/dmmden-turk-f-16lari-somali-federal-guclerini-yanlislikla-bombaladi-iddialarina-yalanlama/4165352",
+        "summary": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), \"Türk F-16'ları Somali federal güçlerini yanlışlıkla bombaladı\" iddialarını yalanladı."
       },
       {
-        "title": "Kasımda en düşük sıcaklık Ardahan'da, en yüksek sıcaklık Ordu'da ölçüldü",
+        "title": "İçişleri Bakanı Çiftçi: Yeni nesil suç çetelerinin finans kaynaklarını kurutacağız",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/kasimda-en-dusuk-sicaklik-ardahanda-en-yuksek-sicaklik-orduda-olculdu/4165025",
-        "summary": "Kasımda en düşük sıcaklık sıfırın altında 15,6 dereceyle Ardahan'da, en yüksek sıcaklık ise 29,1 dereceyle Ordu'da ölçüldü."
+        "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-yeni-nesil-suc-cetelerinin-finans-kaynaklarini-kurutacagiz/4165300",
+        "summary": "İçişleri Bakanı Mustafa Çiftçi, \"Yeni nesil suç çeteleriyle mücadelemizde, bu yapıların finans kaynaklarını kurutacak, dijital bağlantılarını çözecek ve gençlerimize ulaşma yolları..."
       }
     ]
   }
