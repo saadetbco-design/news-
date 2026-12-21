@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 12:29:54",
+  "updated_at": "2026-12-21 23:22:43",
   "markets": {
     "usd_try_kapalicarsi": "51.39 TL",
     "eur_try_kapalicarsi": "54.90 TL",
@@ -9,60 +9,60 @@
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
-    "bullet_1": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
-    "bullet_2": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
-    "bullet_3": "Ukraine unveils rifle sight that lets soldiers see around corners",
+    "red_alert": "SON DAKİKA: US House adopts ban on prediction markets for war and terrorism",
+    "bullet_1": "US House adopts ban on prediction markets for war and terrorism",
+    "bullet_2": "US Navy’s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight",
+    "bullet_3": "US troops on frontline with China step up training to repair runways under fire",
     "defense_news": [
       {
-        "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
+        "title": "US House adopts ban on prediction markets for war and terrorism",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
-        "summary": "A $1 billion expansion of the L3Harris solid rocket motor campus in Virginia will triple munitions manufacturing to meet the military's growing needs, the company said."
+        "url": "https://www.defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/",
+        "summary": "If signed into law, the legislation would impose blanket prohibitions on some of the most controversial prediction markets without addressing markets for sports."
       },
       {
-        "title": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+        "title": "US Navy’s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
-        "summary": "The deal comes amid Germany's latest $22.16B defense initiative as the nation continues its push to become Europe’s strongest military by 2039."
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/",
+        "summary": "The U.S. Navy’s MQ-25A Stingray has notched another milestone, completing its first ferry flight on Dec. 20, the sea service announced."
       },
       {
-        "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
+        "title": "US troops on frontline with China step up training to repair runways under fire",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
-        "summary": "A weapons project backed by Ukraine’s Ministry of Defense unveiled a new smart sighting system this week."
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/",
+        "summary": "U.S. airmen and their allies trained to rapidly repair runways during drills across Japan in October, practicing the skills needed to revive airfields after attacks by China’s grow..."
       },
       {
-        "title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
+        "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/",
-        "summary": "Outgoing Sen. Thom Tillis, R-N.C., upbraids President Trump for offering Russian President Vladimir Putin anything but ‘disdain’ for the invasion of Ukraine."
+        "url": "https://www.defensenews.com/news/2026/12/21/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says/",
+        "summary": "Among the first actions Sen. Chris Coons plans as the new chair of the U.S. Senate Foreign Relations Committee is a hard look at the U.S. war with Iran."
       }
     ],
     "geo_news": [
       {
-        "title": "Bakan Göktaş, Van'daki depremden etkilenen vatandaşlar için 10 milyon lira kaynak aktarıldığını duyurdu",
+        "title": "Konya'da 6 katlı bir bina kısmen çöktü",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bakan-goktas-vandaki-depremden-etkilenen-vatandaslar-icin-10-milyon-lira-kaynak-aktarildigini-duyurdu/4165934",
-        "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Van'ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremden etkilenen vatandaşların temel ihtiyaçlarının karşılanma..."
+        "url": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588",
+        "summary": "Konya'nın Karatay ilçesinde 6 katlı bir bina kısmen çöktü. Sağlık Bakanı Kemal Memişoğlu, 1 kişinin hayatını kaybettiğini bildirdi."
       },
       {
-        "title": "Bakan Işıkhan: Asgari Ücret Tespit Komisyonunun yapısına ilişkin çalıştay düzenleyeceğiz",
+        "title": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasında mütalaa hazırlandı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bakan-isikhan-asgari-ucret-tespit-komisyonunun-yapisina-iliskin-calistay-duzenleyecegiz/4165923",
-        "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonunun yapısına ilişkin ocak ya da şubat ayının başında çalıştay düzenlemeyi planladıklarını bildirdi."
+        "url": "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-mutalaa-hazirlandi/4166511",
+        "summary": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin 37'si tutuklu 436 sanığın yargılandığı davada, Cumhuriyet savcısı esas hakkındaki mütalaasını dava dosyasına sundu."
       },
       {
-        "title": "TBMM Başkanı Kurtulmuş: TBMM'nin yeni bir anayasa yapma konusunda muktedir olduğu kanaatindeyim",
+        "title": "AK Parti Genel Başkan Yardımcısı Terzioğlu, şehit aileleri ve gazilerle bir araya geldi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-tbmmnin-yeni-bir-anayasa-yapma-konusunda-muktedir-oldugu-kanaatindeyim/4165914",
-        "summary": "TBMM Başkanı Numan Kurtulmuş, \"Terörsüz Türkiye konusunda bu kadar açık bir iradeyi ortaya koyan TBMM'nin yeni bir anayasa yapma konusunda da muktedir olduğu kanaatindeyim.\" dedi."
+        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-terzioglu-sehit-aileleri-ve-gazilerle-bir-araya-geldi/4166519",
+        "summary": "AK Parti Genel Başkan Yardımcısı ve Sosyal Politikalar Başkanı Hülya Terzioğlu, Türkiye Harp Malulü Gaziler, Şehit Dul ve Yetimleri Derneğini ziyaret ederek, şehit aileleri ve gazi..."
       },
       {
-        "title": "Cumhurbaşkanı Erdoğan: Yeni anayasa milletin yazdığı bir metin olmalıdır",
+        "title": "\"Hakemler dosyası\" soruşturmasında 2 zanlı tutuklandı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-bir-metin-olmalidir/4165774",
-        "summary": "Cumhurbaşkanı Erdoğan, \"Yeni anayasa milletin yazdığı, parametrelerini bizzat milletin belirlediği bir metin olmalıdır.\" dedi."
+        "url": "https://www.aa.com.tr/tr/gundem/hakemler-dosyasi-sorusturmasinda-2-zanli-tutuklandi-/4166502",
+        "summary": "İstanbul merkezli 4 ilde \"hakemler dosyası\" olarak bilinen soruşturma kapsamında gözaltına alınan 6 şüpheliden 2'si tutuklandı."
       }
     ]
   }
