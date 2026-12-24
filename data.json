@@ -1,19 +1,31 @@
 {
-  "updated_at": "2026-12-23 21:44:14",
+  "updated_at": "2026-12-24 12:01:47",
   "markets": {
-    "usd_try_kapalicarsi": "51.48 TL",
-    "eur_try_kapalicarsi": "55.10 TL",
+    "usd_try_kapalicarsi": "51.58 TL",
+    "eur_try_kapalicarsi": "55.08 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
-    "bullet_1": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
-    "bullet_2": "The US military just released a new counter-drone handbook. Here are the highlights.",
-    "bullet_3": "Analysis: 2027, the year of unfinished wars?",
+    "red_alert": "SON DAKİKA: Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
+    "bullet_1": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
+    "bullet_2": "Ukraine takes out first Russian target with homegrown ballistic missile",
+    "bullet_3": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
     "defense_news": [
+      {
+        "title": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
+        "summary": "The Italian government increased the use of its so-called “Golden Power” authority over the Italian defense and aerospace industry by 71% in 2026."
+      },
+      {
+        "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+        "summary": "The announcement comes the day before the first of three holiday ceasefires."
+      },
       {
         "title": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
         "source": "DEFENSE NEWS",
@@ -25,44 +37,32 @@
         "source": "DEFENSE NEWS",
         "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
         "summary": "The fundamentals handbook draws lessons from Ukraine and other current conflicts about drone warfare."
-      },
-      {
-        "title": "Analysis: 2027, the year of unfinished wars?",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
-        "summary": "The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the United States, its ally Israel or Russia to turn milita..."
-      },
-      {
-        "title": "Japan to fortify Iwo Jima with new military base",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
-        "summary": "Fighter jets and surveillance drones will soon stand alert in the shadow of Mount Suribachi."
       }
     ],
     "geo_news": [
       {
-        "title": "Dışişleri Bakanlığından Peru'da meydana gelen heyelanlara ilişkin açıklama",
+        "title": "İstanbul'da \"yeni nesil suç örgütleri\"ne yönelik operasyonlarda yakalanan 161 zanlı tutuklandı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-peruda-meydana-gelen-heyelanlara-iliskin-aciklama/4169174",
-        "summary": "Dışişleri Bakanlığı, Peru'da meydana gelen heyelanların yol açtığı can kayıpları ve maddi hasardan dolayı derin üzüntü duyulduğunu belirtti."
+        "url": "https://www.aa.com.tr/tr/gundem/istanbulda-yeni-nesil-suc-orgutlerine-yonelik-operasyonlarda-yakalanan-161-zanli-tutuklandi/4169620",
+        "summary": "İstanbul'da \"yeni nesil suç örgütleri\"ne yönelik son 1 ayda düzenlenen operasyonlarda yakalanan 214 şüpheliden 161'i tutuklandı."
       },
       {
-        "title": "Bakan Gürlek, Yargıda Birlik Derneğini ziyaret etti",
+        "title": "AK Parti Genel Başkan Yardımcısı Zorlu, Azerbaycan Cumhurbaşkanı Aliyev'in doğum gününü kutladı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bakan-gurlek-yargida-birlik-dernegini-ziyaret-etti/4169149",
-        "summary": "Adalet Bakanı Akın Gürlek, Yargıda Birlik Derneğini ziyaret etti."
+        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-azerbaycan-cumhurbaskani-aliyevin-dogum-gununu-kutladi/4169704",
+        "summary": "AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, Azerbaycan Cumhurbaşkanı İlham Aliyev'in 65'inci doğum gününü kutladı."
       },
       {
-        "title": "Sakarya'da düzenlenen seminerde \"dijital diplomasi\" ele alındı",
+        "title": "İstanbullu çiftin Haydarpaşa Garı'ndan Medine Tren İstasyonu'na motosikletle uzanan umre yolculuğu",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/sakaryada-duzenlenen-seminerde-dijital-diplomasi-ele-alindi/4169125",
-        "summary": "Sakarya'da \"Dışişleri Bakanlığının Dijital Diplomasi Yönetimi (2015-2025)\" başlıklı seminer düzenlendi."
+        "url": "https://www.aa.com.tr/tr/gundem/istanbullu-ciftin-haydarpasa-garindan-medine-tren-istasyonuna-motosikletle-uzanan-umre-yolculugu/4169526",
+        "summary": "Haydarpaşa Garı önünden motosikletle yola çıkan Hilal ve Fatih Çam çifti, tarihi Hicaz Demir Yolu güzergahını takip ederek Medine Tren İstasyonu'na ulaşmanın ve ardından Mekke'de u..."
       },
       {
-        "title": "AK Parti Genel Başkan Yardımcısı Zorlu'dan \"TDT Sivil Koruma Mekanizması Anlaşması\"na ilişkin açıklama",
+        "title": "Aile ve Sosyal Hizmetler Bakanlığı ile Kültür ve Turizm Bakanlığı arasında işbirliği protokolleri imzalandı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-tdt-sivil-koruma-mekanizmasi-anlasmasina-iliskin-aciklama/4169117",
-        "summary": "Zorlu, Türk Devletleri Teşkilatına üye ülkelerin tamamında onaylanan anlaşmayla, krizlere karşı ortak hareket kabiliyetinin kurumsallaşacağını ve afet ve acil durumlarda ortak müda..."
+        "url": "https://www.aa.com.tr/tr/gundem/aile-ve-sosyal-hizmetler-bakanligi-ile-kultur-ve-turizm-bakanligi-arasinda-isbirligi-protokolleri-imzalandi/4169677",
+        "summary": "Aile ve Sosyal Hizmetler Bakanlığı ile Kültür ve Turizm Bakanlığı arasında 3 işbirliği protokolü imzalandı."
       }
     ]
   }
