@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 12:01:47",
+  "updated_at": "2026-12-24 21:45:19",
   "markets": {
     "usd_try_kapalicarsi": "51.58 TL",
     "eur_try_kapalicarsi": "55.08 TL",
@@ -9,11 +9,17 @@
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
-    "bullet_1": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
-    "bullet_2": "Ukraine takes out first Russian target with homegrown ballistic missile",
-    "bullet_3": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
+    "red_alert": "SON DAKİKA: Hegseth authorizes more military flights for ICE deportations",
+    "bullet_1": "Hegseth authorizes more military flights for ICE deportations",
+    "bullet_2": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
+    "bullet_3": "Ukraine takes out first Russian target with homegrown ballistic missile",
     "defense_news": [
+      {
+        "title": "Hegseth authorizes more military flights for ICE deportations",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
+        "summary": "The Pentagon has signed off on a request from ICE for hundreds of hours of military flights to transport \"illegal aliens\" between the U.S. and ICE's deportation hub in Honduras."
+      },
       {
         "title": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
         "source": "DEFENSE NEWS",
@@ -31,38 +37,32 @@
         "source": "DEFENSE NEWS",
         "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
         "summary": "Ukrainian officials have said the disruption limited the military's ability to intercept Russian attack drones."
-      },
-      {
-        "title": "The US military just released a new counter-drone handbook. Here are the highlights.",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
-        "summary": "The fundamentals handbook draws lessons from Ukraine and other current conflicts about drone warfare."
       }
     ],
     "geo_news": [
       {
-        "title": "İstanbul'da \"yeni nesil suç örgütleri\"ne yönelik operasyonlarda yakalanan 161 zanlı tutuklandı",
+        "title": "İletişim Başkanı Duran'dan Pakistan'daki terör saldırısında hayatını kaybedenler için taziye mesajı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/istanbulda-yeni-nesil-suc-orgutlerine-yonelik-operasyonlarda-yakalanan-161-zanli-tutuklandi/4169620",
-        "summary": "İstanbul'da \"yeni nesil suç örgütleri\"ne yönelik son 1 ayda düzenlenen operasyonlarda yakalanan 214 şüpheliden 161'i tutuklandı."
+        "url": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-pakistandaki-teror-saldirisinda-hayatini-kaybedenler-icin-taziye-mesaji/4170463",
+        "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze namazı sırasında gerçekleştirilen terör saldırısında hayatını kaybedenler iç..."
       },
       {
-        "title": "AK Parti Genel Başkan Yardımcısı Zorlu, Azerbaycan Cumhurbaşkanı Aliyev'in doğum gününü kutladı",
+        "title": "MSB: KAAN-1'in ilk uçuşu, milli havacılık ve savunma sanayimiz açısından tarihi bir dönüm noktasıdır",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-azerbaycan-cumhurbaskani-aliyevin-dogum-gununu-kutladi/4169704",
-        "summary": "AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, Azerbaycan Cumhurbaşkanı İlham Aliyev'in 65'inci doğum gününü kutladı."
+        "url": "https://www.aa.com.tr/tr/gundem/msb-kaan-1in-ilk-ucusu-milli-havacilik-ve-savunma-sanayimiz-acisindan-tarihi-bir-donum-noktasidir/4170428",
+        "summary": "Milli Savunma Bakanlığı (MSB), Hava Kuvvetleri Komutanlığının tecrübe ve katkılarıyla TUSAŞ tarafından geliştirilen KAAN-1'in ilk uçuşunun milli havacılık ve savunma sanayisi açısı..."
       },
       {
-        "title": "İstanbullu çiftin Haydarpaşa Garı'ndan Medine Tren İstasyonu'na motosikletle uzanan umre yolculuğu",
+        "title": "İsim benzerliği nedeniyle Bulgaristan'da 3 ay tutuklu kalan gurbetçi Türkiye'ye getirildi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/istanbullu-ciftin-haydarpasa-garindan-medine-tren-istasyonuna-motosikletle-uzanan-umre-yolculugu/4169526",
-        "summary": "Haydarpaşa Garı önünden motosikletle yola çıkan Hilal ve Fatih Çam çifti, tarihi Hicaz Demir Yolu güzergahını takip ederek Medine Tren İstasyonu'na ulaşmanın ve ardından Mekke'de u..."
+        "url": "https://www.aa.com.tr/tr/gundem/isim-benzerligi-nedeniyle-bulgaristanda-3-ay-tutuklu-kalan-gurbetci-turkiyeye-getirildi/4170438",
+        "summary": "Bulgaristan'da isim benzerliği nedeniyle tutuklandığını belirten Türk vatandaşı Sacettin Demir, yürütülen girişimler sonucu 3 ay sonra tahliye edilerek Türkiye'ye getirildi."
       },
       {
-        "title": "Aile ve Sosyal Hizmetler Bakanlığı ile Kültür ve Turizm Bakanlığı arasında işbirliği protokolleri imzalandı",
+        "title": "Bakan Çiftçi: Van'daki depremlerin ardından bölgede müdahale ve iyileştirme çalışmaları aralıksız sürüyor",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/aile-ve-sosyal-hizmetler-bakanligi-ile-kultur-ve-turizm-bakanligi-arasinda-isbirligi-protokolleri-imzalandi/4169677",
-        "summary": "Aile ve Sosyal Hizmetler Bakanlığı ile Kültür ve Turizm Bakanlığı arasında 3 işbirliği protokolü imzalandı."
+        "url": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vandaki-depremlerin-ardindan-bolgede-mudahale-ve-iyilestirme-calismalari-araliksiz-suruyor/4170433",
+        "summary": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından bölgede müdahale ve iyileştirme çalışmalar..."
       }
     ]
   }
