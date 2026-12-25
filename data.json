@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24 21:45:19",
+  "updated_at": "2026-12-25 11:53:07",
   "markets": {
-    "usd_try_kapalicarsi": "51.58 TL",
-    "eur_try_kapalicarsi": "55.08 TL",
+    "usd_try_kapalicarsi": "51.62 TL",
+    "eur_try_kapalicarsi": "55.25 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
@@ -41,28 +41,28 @@
     ],
     "geo_news": [
       {
-        "title": "İletişim Başkanı Duran'dan Pakistan'daki terör saldırısında hayatını kaybedenler için taziye mesajı",
+        "title": "Dışişleri Bakanlığı, Suriye'deki bombalı saldırıyı en güçlü şekilde kınadı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-pakistandaki-teror-saldirisinda-hayatini-kaybedenler-icin-taziye-mesaji/4170463",
-        "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze namazı sırasında gerçekleştirilen terör saldırısında hayatını kaybedenler iç..."
+        "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-suriyedeki-bombali-saldiriyi-en-guclu-sekilde-kinadi/4170938",
+        "summary": "Dışişleri Bakanlığı, Suriye'nin başkenti Şam'da dün düzenlenen bombalı saldırıyı en güçlü şekilde kınadı."
       },
       {
-        "title": "MSB: KAAN-1'in ilk uçuşu, milli havacılık ve savunma sanayimiz açısından tarihi bir dönüm noktasıdır",
+        "title": "46 ildeki operasyonlarda 225 bin 331 litre sahte ve kaçak alkollü içki ele geçirildi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/msb-kaan-1in-ilk-ucusu-milli-havacilik-ve-savunma-sanayimiz-acisindan-tarihi-bir-donum-noktasidir/4170428",
-        "summary": "Milli Savunma Bakanlığı (MSB), Hava Kuvvetleri Komutanlığının tecrübe ve katkılarıyla TUSAŞ tarafından geliştirilen KAAN-1'in ilk uçuşunun milli havacılık ve savunma sanayisi açısı..."
+        "url": "https://www.aa.com.tr/tr/gundem/46-ildeki-operasyonlarda-225-bin-331-litre-sahte-ve-kacak-alkollu-icki-ele-gecirildi/4170925",
+        "summary": "İçişleri Bakanlığı, 46 ilde \"alkollü içki kaçakçılığı ve sahteciliğine\" yönelik operasyonlar sonucu 225 bin 331 litre sahte ve kaçak alkollü içki ele geçirildiğini bildirdi."
       },
       {
-        "title": "İsim benzerliği nedeniyle Bulgaristan'da 3 ay tutuklu kalan gurbetçi Türkiye'ye getirildi",
+        "title": "Ekrem İmamoğlu'nun \"kişisel verileri hukuka aykırı olarak yaymak\" suçundan yargılanmasına başlandı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/isim-benzerligi-nedeniyle-bulgaristanda-3-ay-tutuklu-kalan-gurbetci-turkiyeye-getirildi/4170438",
-        "summary": "Bulgaristan'da isim benzerliği nedeniyle tutuklandığını belirten Türk vatandaşı Sacettin Demir, yürütülen girişimler sonucu 3 ay sonra tahliye edilerek Türkiye'ye getirildi."
+        "url": "https://www.aa.com.tr/tr/gundem/ekrem-imamoglunun-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-yargilanmasina-baslandi/4170917",
+        "summary": "Tutuklanmasının ardından İstanbul Büyükşehir Belediye Başkanlığı (İBB) görevinden uzaklaştırılan Ekrem İmamoğlu'nun, \"kişisel verileri hukuka aykırı olarak yaymak\" suçundan 7 yıla ..."
       },
       {
-        "title": "Bakan Çiftçi: Van'daki depremlerin ardından bölgede müdahale ve iyileştirme çalışmaları aralıksız sürüyor",
+        "title": "Milli İstihbarat Akademisi ilk mezunlarını verdi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vandaki-depremlerin-ardindan-bolgede-mudahale-ve-iyilestirme-calismalari-araliksiz-suruyor/4170433",
-        "summary": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından bölgede müdahale ve iyileştirme çalışmalar..."
+        "url": "https://www.aa.com.tr/tr/gundem/milli-istihbarat-akademisi-ilk-mezunlarini-verdi/4170910",
+        "summary": "Milli İstihbarat Akademisi (MİA), bugün düzenlenen törenle ilk mezunlarını verdi."
       }
     ]
   }
