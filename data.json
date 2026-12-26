@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 21:46:23",
+  "updated_at": "2026-12-26 11:22:56",
   "markets": {
-    "usd_try_kapalicarsi": "51.62 TL",
+    "usd_try_kapalicarsi": "51.64 TL",
     "eur_try_kapalicarsi": "55.25 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
@@ -41,28 +41,28 @@
     ],
     "geo_news": [
       {
-        "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+        "title": "Hukuk muhakemelerindeki gider avansı ve tanıklık ücret tarifeleri Resmi Gazete'de",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi/4171448",
-        "summary": "Ulaştırma ve Altyapı Bakanlığı Sivil Havacılık Genel Müdürlüğüne (SHGM) Cengiz Paşaoğlu getirildi."
+        "url": "https://www.aa.com.tr/tr/gundem/hukuk-muhakemelerindeki-gider-avansi-ve-taniklik-ucret-tarifeleri-resmi-gazetede/4171620",
+        "summary": "Hukuk Muhakemeleri Kanunu kapsamındaki yargılamalara ilişkin Gider Avansı Tarifesi ve Tanık Ücret Tarifesi tebliğleri Resmi Gazete'de yayımlandı."
       },
       {
-        "title": "Yeni nesil suç örgütlerine yönelik Ankara merkezli operasyonda 24 şüpheli tutuklandı",
+        "title": "CANLI- Cumhurbaşkanı Erdoğan konuşuyor",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/yeni-nesil-suc-orgutlerine-yonelik-ankara-merkezli-operasyonda-24-supheli-tutuklandi/4171440",
-        "summary": "Ankara merkezli 11 ilde yeni nesil suç örgütlerine yönelik düzenlenen operasyonda 24 şüpheli tutuklandı."
+        "url": "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4171644",
+        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Konak Meydanı’nda \"İzmir Eğitim Yatırımları Toplu Açılış Töreni\"nde konuşuyor."
       },
       {
-        "title": "İstanbul Emniyet Müdürü Yıldız, yılbaşı öncesi güvenlik uygulamalarını denetledi",
+        "title": "Rusya adli makamlarınca uluslararası seviyede aranan Sergey Magin, Antalya'da yakalandı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/istanbul-emniyet-muduru-yildiz-yilbasi-oncesi-guvenlik-uygulamalarini-denetledi/4171310",
-        "summary": "İstanbul Emniyet Müdürü Selami Yıldız, yeni yıla sayılı günler kala Beyoğlu'nda düzenlenen asayiş ve huzur uygulamalarını yerinde denetledi."
+        "url": "https://www.aa.com.tr/tr/gundem/rusya-adli-makamlarinca-uluslararasi-seviyede-aranan-sergey-magin-antalyada-yakalandi/4171656",
+        "summary": "İçişleri Bakanlığı, Rusya adli makamlarınca \"suç örgütü üyeliği ve kara para aklama\" suçlarından difüzyon mesajıyla uluslararası seviyede aranan Sergey Magin'in, Antalya'da yakalan..."
       },
       {
-        "title": "Galata Köprüsü'ndeki yürüyüş için hazırlanan \"Gazze'de Bir Çiçek\" şarkısı yayımlandı",
+        "title": "Aydın'da balıkçıların ağlarına yavru Akdeniz foku takıldı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/galata-koprusundeki-yuruyus-icin-hazirlanan-gazzede-bir-cicek-sarkisi-yayimlandi/4171171",
-        "summary": "Şarkıcı Semicenk'in 1 Ocak 2027'de Galata Köprüsü'nde düzenlenecek Gazze yürüyüşü kapsamında bölgede yaşanan insanlık dramına dikkati çekmek amacıyla hazırladığı \"Gazze'de Bir Çiçe..."
+        "url": "https://www.aa.com.tr/tr/gundem/aydinda-balikcilarin-aglarina-yavru-akdeniz-foku-takildi/4171652",
+        "summary": "Aydın'ın Didim ilçesinde denize açılan balıkçı ağlarına yavru bir fok takıldı. Akdeniz foku daha sonra suya geri döndü."
       }
     ]
   }
