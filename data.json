@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-12-28 13:48:42",
+  "updated_at": "2026-12-29 00:50:17",
   "markets": {
-    "usd_try_kapalicarsi": "51.65 TL",
-    "eur_try_kapalicarsi": "55.26 TL",
+    "usd_try_kapalicarsi": "51.66 TL",
+    "eur_try_kapalicarsi": "55.16 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Blasts heard in Havana as US strikes Cuba",
-    "bullet_1": "Blasts heard in Havana as US strikes Cuba",
-    "bullet_2": "Inside the Pringles-fueled weekend sprints feeding Europe’s defense tech",
-    "bullet_3": "Trump says US hit military targets in Cuba",
+    "red_alert": "SON DAKİKA: Polymarket bets placed before US strikes on Cuba, report says",
+    "bullet_1": "Polymarket bets placed before US strikes on Cuba, report says",
+    "bullet_2": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
+    "bullet_3": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
     "defense_news": [
       {
-        "title": "Blasts heard in Havana as US strikes Cuba",
+        "title": "Polymarket bets placed before US strikes on Cuba, report says",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/video/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/",
-        "summary": "The U.S. military on Monday struck what President Trump described as a drone making facility in Havana, Cuba."
+        "url": "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
+        "summary": "Scores of newly created accounts on Polymarket's offshore prediction market platform made bets that appeared well-timed and lucrative ahead of U.S. military strikes on Cuba."
       },
       {
-        "title": "Inside the Pringles-fueled weekend sprints feeding Europe’s defense tech",
+        "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech/",
-        "summary": "Builders at the Paris event said they came for reasons from just wanting to make something physical to finding a defense job, from supporting Ukraine to bolstering European resilie..."
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
+        "summary": "The Pentagon is moving aggressively to develop interceptors that can stop jet-powered drones employed by Russia and Iran."
       },
       {
-        "title": "Trump says US hit military targets in Cuba",
+        "title": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/the-americas/2026/12/28/trump-says-us-hit-military-targets-in-cuba/",
-        "summary": "President Donald Trump said on Monday that the U.S. had struck military facilities and destroyed weapons in Cuba's capital Havana after long threatening its communist leadership."
+        "url": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/",
+        "summary": "Gen. Dan Caine confirmed Monday that intelligence and refueling aircraft were launched in support of the operation, while four F-35A Lightning fighter jets executed the strikes."
       },
       {
-        "title": "US Navy ship spotted off Cuba as fears of military strike mount",
+        "title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
-        "summary": "The expeditionary mobile base USS Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship."
+        "url": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
+        "summary": "The Pentagon sent additional troops to defend Naval Station Guantanamo Bay ahead of Monday’s strikes against Cuba, Gen. Dan Caine confirmed Monday."
       }
     ],
     "geo_news": [
       {
-        "title": "Van'da depremden etkilenen 1625 kişi, otel, yurt ve misafirhanelerde ağırlanıyor",
+        "title": "Dışişleri Bakanı Fidan, Suudi Arabistan Dışişleri Bakanı Bin Ferhan ile telefonda konuştu",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenen-1625-kisi-otel-yurt-ve-misafirhanelerde-agirlaniyor/4173604",
-        "summary": "Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından evlerine giremeyen 1625 kişi, kent genelinde 13 noktadaki otel, yurt ve misafirhanelerde konaklıyor."
+        "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-suudi-arabistan-disisleri-bakani-bin-ferhan-ile-telefonda-konustu/4174086",
+        "summary": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Faysal bin Ferhan ile telefonda, bölgedeki son gelişmeleri ele aldı."
       },
       {
-        "title": "Ankara'da vaşaklar sitenin güvenlik kamerasınca görüntülendi",
+        "title": "Hakkari ve Van'da kar nedeniyle bazı bölgelerde eğitime bir gün ara verildi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/ankarada-vasaklar-sitenin-guvenlik-kamerasinca-goruntulendi/4173576",
-        "summary": "Ankara'nın Gölbaşı ilçesinde vaşaklar, sitenin güvenlik kamerasınca görüntülendi."
+        "url": "https://www.aa.com.tr/tr/gundem/hakkari-ve-vanda-kar-nedeniyle-bazi-bolgelerde-egitime-bir-gun-ara-verildi/4174001",
+        "summary": "Hakkari'de etkili olan kar yağışı nedeniyle kent merkezi ile Yüksekova ve Şemdinli ilçelerindeki okullarda eğitime bir gün ara verildi. Van'ın Başkale ilçesinde ise taşımalı eğitim..."
       },
       {
-        "title": "AK Parti MYK toplandı",
+        "title": "Bakan Çiftçi'den kimlik kartlarının geçerlilik süresine ilişkin uyarı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-myk-toplandi/4173570",
-        "summary": "AK Parti Merkez Yürütme Kurulu (MYK), Cumhurbaşkanı ve AK Parti Genel Başkanı Recep Tayyip Erdoğan'ın başkanlığında toplandı."
+        "url": "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari/4173975",
+        "summary": "İçişleri Bakanı Mustafa Çiftçi, yılın son günlerine yaklaşılırken 10 yıllık geçerlilik süresi dolmak üzere olan kimlik kartlarının yenilenmesi gerektiğini bildirdi."
       },
       {
-        "title": "Esenyurt'ta kentsel dönüşüme giren bina D-100 kara yoluna doğru yıkıldı",
+        "title": "Kayseri'de fabrikada çıkan yangın söndürüldü",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/esenyurtta-kentsel-donusume-giren-bina-d-100-kara-yoluna-dogru-yikildi/4173567",
-        "summary": "Esenyurt'ta, kentsel dönüşüm kapsamında kontrollü yıkım çalışması yapılan bina, D-100 kara yoluna doğru yıkıldı."
+        "url": "https://www.aa.com.tr/tr/gundem/kayseride-fabrikada-cikan-yangin-sonduruldu/4173946",
+        "summary": "Kayseri Organize Sanayi Bölgesi'ndeki (OSB) çelik fabrikasında çıkan yangın söndürüldü."
       }
     ]
   }
