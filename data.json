@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 00:50:17",
+  "updated_at": "2026-12-29 13:13:33",
   "markets": {
     "usd_try_kapalicarsi": "51.66 TL",
     "eur_try_kapalicarsi": "55.16 TL",
@@ -9,11 +9,17 @@
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Polymarket bets placed before US strikes on Cuba, report says",
-    "bullet_1": "Polymarket bets placed before US strikes on Cuba, report says",
-    "bullet_2": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
-    "bullet_3": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
+    "red_alert": "SON DAKİKA: US prepared for retaliation by Cuba that never came",
+    "bullet_1": "US prepared for retaliation by Cuba that never came",
+    "bullet_2": "Polymarket bets placed before US strikes on Cuba, report says",
+    "bullet_3": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
     "defense_news": [
+      {
+        "title": "US prepared for retaliation by Cuba that never came",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
+        "summary": "The Pentagon prepared for possible Cuban retaliation and a risky evacuation of U.S. diplomats from Havana before carrying out a surprise airstrike on Monday."
+      },
       {
         "title": "Polymarket bets placed before US strikes on Cuba, report says",
         "source": "DEFENSE NEWS",
@@ -31,38 +37,32 @@
         "source": "DEFENSE NEWS",
         "url": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/",
         "summary": "Gen. Dan Caine confirmed Monday that intelligence and refueling aircraft were launched in support of the operation, while four F-35A Lightning fighter jets executed the strikes."
-      },
-      {
-        "title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
-        "summary": "The Pentagon sent additional troops to defend Naval Station Guantanamo Bay ahead of Monday’s strikes against Cuba, Gen. Dan Caine confirmed Monday."
       }
     ],
     "geo_news": [
       {
-        "title": "Dışişleri Bakanı Fidan, Suudi Arabistan Dışişleri Bakanı Bin Ferhan ile telefonda konuştu",
+        "title": "Prof. Dr. Medaim Yanık Yalova'da son yolculuğuna uğurlandı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-suudi-arabistan-disisleri-bakani-bin-ferhan-ile-telefonda-konustu/4174086",
-        "summary": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Faysal bin Ferhan ile telefonda, bölgedeki son gelişmeleri ele aldı."
+        "url": "https://www.aa.com.tr/tr/gundem/prof-dr-medaim-yanik-yalovada-son-yolculuguna-ugurlandi/4174533",
+        "summary": "İbn Haldun Üniversitesi Psikoloji Bölümü Öğretim Üyesi ve Psikoterapi Uygulama ve Araştırma Merkezi (İPAM) Yönetim Kurulu Üyesi Prof. Dr. Medaim Yanık'ın cenazesi Yalova'da toprağa..."
       },
       {
-        "title": "Hakkari ve Van'da kar nedeniyle bazı bölgelerde eğitime bir gün ara verildi",
+        "title": "Iğdır'da uyduyla izlenen bozkır delicesinin 53 bin 916 kilometrelik yolculuğu",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/hakkari-ve-vanda-kar-nedeniyle-bazi-bolgelerde-egitime-bir-gun-ara-verildi/4174001",
-        "summary": "Hakkari'de etkili olan kar yağışı nedeniyle kent merkezi ile Yüksekova ve Şemdinli ilçelerindeki okullarda eğitime bir gün ara verildi. Van'ın Başkale ilçesinde ise taşımalı eğitim..."
+        "url": "https://www.aa.com.tr/tr/gundem/igdirda-uyduyla-izlenen-bozkir-delicesinin-53-bin-916-kilometrelik-yolculugu/4174380",
+        "summary": "Iğdır’da uydu verici takılarak takibe alınan bozkır delicesi, 996 günde 53 bin 916 kilometre uçtu."
       },
       {
-        "title": "Bakan Çiftçi'den kimlik kartlarının geçerlilik süresine ilişkin uyarı",
+        "title": "Üsküdar'da Gazze yararına \"Üsküdar'dan Gazze'ye Kardeşlik Eli\" kermesi düzenlendi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari/4173975",
-        "summary": "İçişleri Bakanı Mustafa Çiftçi, yılın son günlerine yaklaşılırken 10 yıllık geçerlilik süresi dolmak üzere olan kimlik kartlarının yenilenmesi gerektiğini bildirdi."
+        "url": "https://www.aa.com.tr/tr/gundem/uskudarda-gazze-yararina-uskudardan-gazzeye-kardeslik-eli-kermesi-duzenlendi/4171122",
+        "summary": "Üsküdar Belediyesi ile sivil toplum kuruluşlarının işbirliğinde, Gazze'deki ihtiyaç sahiplerine destek olmak amacıyla \"Üsküdar'dan Gazze'ye Kardeşlik Eli\" kermesi düzenlendi."
       },
       {
-        "title": "Kayseri'de fabrikada çıkan yangın söndürüldü",
+        "title": "ÖSYM sözleşmeli sağlık personeli alımı için tercih sürecini yarın başlatacak",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/kayseride-fabrikada-cikan-yangin-sonduruldu/4173946",
-        "summary": "Kayseri Organize Sanayi Bölgesi'ndeki (OSB) çelik fabrikasında çıkan yangın söndürüldü."
+        "url": "https://www.aa.com.tr/tr/gundem/osym-sozlesmeli-saglik-personeli-alimi-icin-tercih-surecini-yarin-baslatacak/4174555",
+        "summary": "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) Başkanlığı, Sağlık Bakanlığının sözleşmeli sağlık personeli pozisyonuna yerleştirme yapmak için adayların tercih sürecini yarın başlataca..."
       }
     ]
   }
