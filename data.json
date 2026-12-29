@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 13:13:33",
+  "updated_at": "2026-12-29 22:32:22",
   "markets": {
     "usd_try_kapalicarsi": "51.66 TL",
     "eur_try_kapalicarsi": "55.16 TL",
@@ -9,60 +9,60 @@
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: US prepared for retaliation by Cuba that never came",
-    "bullet_1": "US prepared for retaliation by Cuba that never came",
-    "bullet_2": "Polymarket bets placed before US strikes on Cuba, report says",
-    "bullet_3": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
+    "red_alert": "SON DAKİKA: DoD wants swarms of X-ray drones to detect nuclear bombs",
+    "bullet_1": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+    "bullet_2": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
+    "bullet_3": "Bangladesh turns to China for fighter jets to modernize its Air Force",
     "defense_news": [
       {
-        "title": "US prepared for retaliation by Cuba that never came",
+        "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
-        "summary": "The Pentagon prepared for possible Cuban retaliation and a risky evacuation of U.S. diplomats from Havana before carrying out a surprise airstrike on Monday."
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+        "summary": "The U.S. military is looking to acquire drones equipped with X-ray scanners to detect nuclear bombs and other weapons of mass destruction."
       },
       {
-        "title": "Polymarket bets placed before US strikes on Cuba, report says",
+        "title": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
-        "summary": "Scores of newly created accounts on Polymarket's offshore prediction market platform made bets that appeared well-timed and lucrative ahead of U.S. military strikes on Cuba."
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
+        "summary": "Questions remain regarding the scale and scope of Cuba's drone and missile arsenal."
       },
       {
-        "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
+        "title": "Bangladesh turns to China for fighter jets to modernize its Air Force",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
-        "summary": "The Pentagon is moving aggressively to develop interceptors that can stop jet-powered drones employed by Russia and Iran."
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
+        "summary": "Bangladesh has signed an agreement with China to buy Chengdu Aircraft Corporation’s J-10 CE fighter jets, expanding Beijing's role as an arms supplier in the region."
       },
       {
-        "title": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
+        "title": "The South China Sea cauldron threatens to boil over",
         "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/",
-        "summary": "Gen. Dan Caine confirmed Monday that intelligence and refueling aircraft were launched in support of the operation, while four F-35A Lightning fighter jets executed the strikes."
+        "url": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
+        "summary": "Despite harmonious rhetoric from the various U.S.-China leadership summits, the table is set for conflict, writes analyst Lyle Goldstein."
       }
     ],
     "geo_news": [
       {
-        "title": "Prof. Dr. Medaim Yanık Yalova'da son yolculuğuna uğurlandı",
+        "title": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/prof-dr-medaim-yanik-yalovada-son-yolculuguna-ugurlandi/4174533",
-        "summary": "İbn Haldun Üniversitesi Psikoloji Bölümü Öğretim Üyesi ve Psikoterapi Uygulama ve Araştırma Merkezi (İPAM) Yönetim Kurulu Üyesi Prof. Dr. Medaim Yanık'ın cenazesi Yalova'da toprağa..."
+        "url": "https://www.aa.com.tr/tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede/4175135",
+        "summary": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi."
       },
       {
-        "title": "Iğdır'da uyduyla izlenen bozkır delicesinin 53 bin 916 kilometrelik yolculuğu",
+        "title": "Sağlık Bakanlığı 29 bin 61 personel alacak",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/igdirda-uyduyla-izlenen-bozkir-delicesinin-53-bin-916-kilometrelik-yolculugu/4174380",
-        "summary": "Iğdır’da uydu verici takılarak takibe alınan bozkır delicesi, 996 günde 53 bin 916 kilometre uçtu."
+        "url": "https://www.aa.com.tr/tr/gundem/saglik-bakanligi-29-bin-61-personel-alacak/4175121",
+        "summary": "Sağlık Bakanlığının merkez ve taşra teşkilatında görevlendirilmek üzere 29 bin 61 sözleşmeli personel alınmasına ilişkin ilan Resmi Gazete'de yayımlandı."
       },
       {
-        "title": "Üsküdar'da Gazze yararına \"Üsküdar'dan Gazze'ye Kardeşlik Eli\" kermesi düzenlendi",
+        "title": "Milli Eğitim Bakanı Tekin: İmam hatip okullarını devam ettiren nesil olacağız",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/uskudarda-gazze-yararina-uskudardan-gazzeye-kardeslik-eli-kermesi-duzenlendi/4171122",
-        "summary": "Üsküdar Belediyesi ile sivil toplum kuruluşlarının işbirliğinde, Gazze'deki ihtiyaç sahiplerine destek olmak amacıyla \"Üsküdar'dan Gazze'ye Kardeşlik Eli\" kermesi düzenlendi."
+        "url": "https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-imam-hatip-okullarini-devam-ettiren-nesil-olacagiz/4175116",
+        "summary": "Milli Eğitim Bakanı Yusuf Tekin, \"Sayın Cumhurbaşkanımız imam hatip okullarının üçüncü kurucusu olmuştur ve inşallah bizler de onu devam ettiren nesil olacağız.\" dedi."
       },
       {
-        "title": "ÖSYM sözleşmeli sağlık personeli alımı için tercih sürecini yarın başlatacak",
+        "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/osym-sozlesmeli-saglik-personeli-alimi-icin-tercih-surecini-yarin-baslatacak/4174555",
-        "summary": "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) Başkanlığı, Sağlık Bakanlığının sözleşmeli sağlık personeli pozisyonuna yerleştirme yapmak için adayların tercih sürecini yarın başlataca..."
+        "url": "https://www.aa.com.tr/tr/gundem/sivasin-zara-ilcesinde-egitime-1-gun-ara-verildi/4175097",
+        "summary": "Sivas'ın Zara ilçesinde olumsuz hava koşulları nedeniyle bugün eğitime ara verildi."
       }
     ]
   }
