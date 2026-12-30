@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-29 22:32:22",
+  "updated_at": "2026-12-30 12:27:15",
   "markets": {
-    "usd_try_kapalicarsi": "51.66 TL",
-    "eur_try_kapalicarsi": "55.16 TL",
+    "usd_try_kapalicarsi": "51.73 TL",
+    "eur_try_kapalicarsi": "55.09 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: DoD wants swarms of X-ray drones to detect nuclear bombs",
-    "bullet_1": "DoD wants swarms of X-ray drones to detect nuclear bombs",
-    "bullet_2": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
-    "bullet_3": "Bangladesh turns to China for fighter jets to modernize its Air Force",
+    "red_alert": "SON DAKİKA: Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
+    "bullet_1": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
+    "bullet_2": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+    "bullet_3": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
     "defense_news": [
+      {
+        "title": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
+        "summary": "The Turkish Ministry of National Defence (MND) announced on Wednesday that the S-400 long-range air defense system acquired from Russia had departed from Turkey."
+      },
       {
         "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
         "source": "DEFENSE NEWS",
@@ -31,38 +37,32 @@
         "source": "DEFENSE NEWS",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
         "summary": "Bangladesh has signed an agreement with China to buy Chengdu Aircraft Corporation’s J-10 CE fighter jets, expanding Beijing's role as an arms supplier in the region."
-      },
-      {
-        "title": "The South China Sea cauldron threatens to boil over",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
-        "summary": "Despite harmonious rhetoric from the various U.S.-China leadership summits, the table is set for conflict, writes analyst Lyle Goldstein."
       }
     ],
     "geo_news": [
       {
-        "title": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de",
+        "title": "Taşınmaz değerleme raporu verilerinin tapuya aktarılmasına ilişkin yönetmelik Resmi Gazete'de",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede/4175135",
-        "summary": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi."
+        "url": "https://www.aa.com.tr/tr/gundem/tasinmaz-degerleme-raporu-verilerinin-tapuya-aktarilmasina-iliskin-yonetmelik-resmi-gazetede/4175801",
+        "summary": "\"Taşınmaz Değerleme Raporu Verilerinin Tapu ve Kadastro Genel Müdürlüğüne Elektronik Ortamda Gönderilmesine İlişkin Yönetmelik\", Resmi Gazete'de yayımlandı."
       },
       {
-        "title": "Sağlık Bakanlığı 29 bin 61 personel alacak",
+        "title": "Yılbaşı gecesi yurdun doğusunda yağmur ve kar bekleniyor",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/saglik-bakanligi-29-bin-61-personel-alacak/4175121",
-        "summary": "Sağlık Bakanlığının merkez ve taşra teşkilatında görevlendirilmek üzere 29 bin 61 sözleşmeli personel alınmasına ilişkin ilan Resmi Gazete'de yayımlandı."
+        "url": "https://www.aa.com.tr/tr/gundem/yilbasi-gecesi-yurdun-dogusunda-yagmur-ve-kar-bekleniyor/4175758",
+        "summary": "Yılbaşı gecesi yurdun doğu kesimlerinde yağmur ve kar, diğer bölgelerde ise parçalı bulutlu hava bekleniyor."
       },
       {
-        "title": "Milli Eğitim Bakanı Tekin: İmam hatip okullarını devam ettiren nesil olacağız",
+        "title": "AK Parti Sözcüsü Çelik'ten Mizgin Türk için taziye mesajı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-imam-hatip-okullarini-devam-ettiren-nesil-olacagiz/4175116",
-        "summary": "Milli Eğitim Bakanı Yusuf Tekin, \"Sayın Cumhurbaşkanımız imam hatip okullarının üçüncü kurucusu olmuştur ve inşallah bizler de onu devam ettiren nesil olacağız.\" dedi."
+        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-mizgin-turk-icin-taziye-mesaji-/4175748",
+        "summary": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ün vefat eden kızı Mizgin Türk için taziye mesajı yayımladı."
       },
       {
-        "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
+        "title": "Türkiye'nin tatlı su tüketiminin 2050'de mevcut potansiyeli aşabileceği öngörülüyor",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/sivasin-zara-ilcesinde-egitime-1-gun-ara-verildi/4175097",
-        "summary": "Sivas'ın Zara ilçesinde olumsuz hava koşulları nedeniyle bugün eğitime ara verildi."
+        "url": "https://www.aa.com.tr/tr/gundem/turkiyenin-tatli-su-tuketiminin-2050de-mevcut-potansiyeli-asabilecegi-ongoruluyor/4175736",
+        "summary": "Türkiye'nin kullanılabilir tatlı su potansiyelinin 2050'ye kadar yüzde 10 azalması, mevcut tüketim eğilimlerinin sürmesi halinde tüketimin potansiyelin yüzde 102'sine ulaşması bekl..."
       }
     ]
   }
