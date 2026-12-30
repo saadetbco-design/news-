@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 12:27:15",
+  "updated_at": "2026-12-30 22:35:59",
   "markets": {
     "usd_try_kapalicarsi": "51.73 TL",
     "eur_try_kapalicarsi": "55.09 TL",
@@ -9,60 +9,60 @@
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
-    "bullet_1": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
-    "bullet_2": "DoD wants swarms of X-ray drones to detect nuclear bombs",
-    "bullet_3": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
+    "red_alert": "SON DAKİKA: SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+    "bullet_1": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+    "bullet_2": "US Army accepts first M1E3 Abrams prototype",
+    "bullet_3": "Europe’s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses",
     "defense_news": [
+      {
+        "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+        "summary": "Another weapon has arrived in the Pentagon's autonomous arsenal: a drone-killing drone that can reach speeds of nearly 200 miles per hour."
+      },
+      {
+        "title": "US Army accepts first M1E3 Abrams prototype",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/",
+        "summary": "General Dynamics Land Systems' next-gen battle tank introduces three-person crews, an unmanned turret and autoloader system, and hybrid propulsion, among other changes."
+      },
+      {
+        "title": "Europe’s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/",
+        "summary": "As Europe continued to spend record amounts on rearmament in 2026, the continent’s defense industry benefited, led by major primes as well as relative newcomers."
+      },
       {
         "title": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
         "source": "DEFENSE NEWS",
         "url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
         "summary": "The Turkish Ministry of National Defence (MND) announced on Wednesday that the S-400 long-range air defense system acquired from Russia had departed from Turkey."
-      },
-      {
-        "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
-        "summary": "The U.S. military is looking to acquire drones equipped with X-ray scanners to detect nuclear bombs and other weapons of mass destruction."
-      },
-      {
-        "title": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
-        "summary": "Questions remain regarding the scale and scope of Cuba's drone and missile arsenal."
-      },
-      {
-        "title": "Bangladesh turns to China for fighter jets to modernize its Air Force",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
-        "summary": "Bangladesh has signed an agreement with China to buy Chengdu Aircraft Corporation’s J-10 CE fighter jets, expanding Beijing's role as an arms supplier in the region."
       }
     ],
     "geo_news": [
       {
-        "title": "Taşınmaz değerleme raporu verilerinin tapuya aktarılmasına ilişkin yönetmelik Resmi Gazete'de",
+        "title": "Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/tasinmaz-degerleme-raporu-verilerinin-tapuya-aktarilmasina-iliskin-yonetmelik-resmi-gazetede/4175801",
-        "summary": "\"Taşınmaz Değerleme Raporu Verilerinin Tapu ve Kadastro Genel Müdürlüğüne Elektronik Ortamda Gönderilmesine İlişkin Yönetmelik\", Resmi Gazete'de yayımlandı."
+        "url": "https://www.aa.com.tr/tr/gundem/kabine-uyelerinden-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-/4176296",
+        "summary": "Cumhurbaşkanlığı Kabinesi üyeleri, Gazze'de yaşanan zulme sessiz kalmamak ve Filistin halkının haklı mücadelesine destek olmak amacıyla 1 Ocak'ta Galata Köprüsü'nde düzenlenecek de..."
       },
       {
-        "title": "Yılbaşı gecesi yurdun doğusunda yağmur ve kar bekleniyor",
+        "title": "Dışişleri Bakanlığı, Mozambik'te gerçekleştirilen terör saldırılarını şiddetle kınadı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/yilbasi-gecesi-yurdun-dogusunda-yagmur-ve-kar-bekleniyor/4175758",
-        "summary": "Yılbaşı gecesi yurdun doğu kesimlerinde yağmur ve kar, diğer bölgelerde ise parçalı bulutlu hava bekleniyor."
+        "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-mozambikte-gerceklestirilen-teror-saldirilarini-siddetle-kinadi/4176310",
+        "summary": "Dışişleri Bakanlığı, Mozambik'in kuzeyinde son günlerde gerçekleştirilen ve çok sayıda masum insanın hayatına mal olan \"menfur terör saldırılarını\" şiddetle kınadı."
       },
       {
-        "title": "AK Parti Sözcüsü Çelik'ten Mizgin Türk için taziye mesajı",
+        "title": "Cumhurbaşkanı Yardımcısı Yılmaz'dan 2026 yılına ilişkin paylaşım",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-mizgin-turk-icin-taziye-mesaji-/4175748",
-        "summary": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ün vefat eden kızı Mizgin Türk için taziye mesajı yayımladı."
+        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmazdan-2026-yilina-iliskin-paylasim/4176193",
+        "summary": "Cumhurbaşkanı Yardımcısı Yılmaz, \"Bu yıl da savunma sanayisinden sağlığa, ulaştırmadan teknolojiye, ekonomiden diplomasiye Türkiye Yüzyılı hedeflerimiz ışığında ülkemizi her alanda..."
       },
       {
-        "title": "Türkiye'nin tatlı su tüketiminin 2050'de mevcut potansiyeli aşabileceği öngörülüyor",
+        "title": "İletişim Başkanlığı, 2026'da yanıltıcı iddialara karşı 9 dilde 229 açıklama yapıldığını bildirdi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/turkiyenin-tatli-su-tuketiminin-2050de-mevcut-potansiyeli-asabilecegi-ongoruluyor/4175736",
-        "summary": "Türkiye'nin kullanılabilir tatlı su potansiyelinin 2050'ye kadar yüzde 10 azalması, mevcut tüketim eğilimlerinin sürmesi halinde tüketimin potansiyelin yüzde 102'sine ulaşması bekl..."
+        "url": "https://www.aa.com.tr/tr/gundem/iletisim-baskanligi-2026da-yaniltici-iddialara-karsi-9-dilde-229-aciklama-yapildigini-bildirdi/4176190",
+        "summary": "Cumhurbaşkanlığı İletişim Başkanlığı, 2026'da kamuoyunu yanıltan iddialara karşı 9 dilde 229 açıklama yapıldığını bildirdi."
       }
     ]
   }
