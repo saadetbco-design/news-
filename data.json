@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 12:49:05",
+  "updated_at": "2026-12-31 22:26:40",
   "markets": {
     "usd_try_kapalicarsi": "51.74 TL",
     "eur_try_kapalicarsi": "54.87 TL",
@@ -9,60 +9,60 @@
   },
   "briefing": {
     "greeting": "Günaydın Saadet. Canlı Akış Aktif.",
-    "red_alert": "SON DAKİKA: US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
-    "bullet_1": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
-    "bullet_2": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
-    "bullet_3": "US Army accepts first M1E3 Abrams prototype",
+    "red_alert": "SON DAKİKA: Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
+    "bullet_1": "Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
+    "bullet_2": "DARPA explores mining asteroids for rocket propellant",
+    "bullet_3": "China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says",
     "defense_news": [
+      {
+        "title": "Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+        "summary": "Ukrainian troops say they are losing drones as Russian EW cuts access and Starlink service slows, adding urgency to Europe’s search for an alternative to Elon Musk’s network."
+      },
+      {
+        "title": "DARPA explores mining asteroids for rocket propellant",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
+        "summary": "The military research agency said mining propellant from asteroids would make space travel significantly more practical."
+      },
+      {
+        "title": "China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says",
+        "source": "DEFENSE NEWS",
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/",
+        "summary": "Such policies worry arms control experts, who point to the dangers of making catastrophic decisions under extreme time pressure."
+      },
       {
         "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
         "source": "DEFENSE NEWS",
         "url": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
         "summary": "The White House’s claims that the Havana strikes were necessary to preemptively take out an ‘imminent threat’ could bolster Moscow's arguments for invading Ukraine, Ian Kelly told ..."
-      },
-      {
-        "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
-        "summary": "Another weapon has arrived in the Pentagon's autonomous arsenal: a drone-killing drone that can reach speeds of nearly 200 miles per hour."
-      },
-      {
-        "title": "US Army accepts first M1E3 Abrams prototype",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/",
-        "summary": "General Dynamics Land Systems' next-gen battle tank introduces three-person crews, an unmanned turret and autoloader system, and hybrid propulsion, among other changes."
-      },
-      {
-        "title": "Europe’s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses",
-        "source": "DEFENSE NEWS",
-        "url": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/",
-        "summary": "As Europe continued to spend record amounts on rearmament in 2026, the continent’s defense industry benefited, led by major primes as well as relative newcomers."
       }
     ],
     "geo_news": [
       {
-        "title": "TİKA Başkanı Eren, 2026'da 1800'ü aşkın projeyle yerel kalkınmaya katkı sunduklarını belirtti",
+        "title": "Yeni yılın ilk bebekleri dünyaya geldi",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/tika-baskani-eren-2026da-1800u-askin-projeyle-yerel-kalkinmaya-katki-sunduklarini-belirtti/4177056",
-        "summary": "Türk İşbirliği ve Koordinasyon Ajansı (TİKA) Başkanı Abdullah Eren, 2026'da 1800'ü aşkın projeyle yerel kalkınmaya katkı sunduklarını belirterek 160'tan fazla ülkede faaliyet yürüt..."
+        "url": "https://www.aa.com.tr/tr/gundem/yeni-yilin-ilk-bebekleri-dunyaya-geldi/4177556",
+        "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesi Sarıyer Yerleşkesi'ndeki yeni yılın ilk bebeklerini ziyaret etti."
       },
       {
-        "title": "MSB, Mehmetçiğin yeni yıl mesajını paylaştı",
+        "title": "Siyasilerden yeni yıl mesajları",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/msb-mehmetcigin-yeni-yil-mesajini-paylasti/4176960",
-        "summary": "Milli Savunma Bakanlığı (MSB), Türkiye'nin farklı bölgelerinde ve yurt dışında görev yapan Mehmetçiğin yeni yıl mesajını paylaştı."
+        "url": "https://www.aa.com.tr/tr/gundem/siyasilerden-yeni-yil-mesajlari/4177528",
+        "summary": "Siyasiler, yeni yıl dolayısıyla tebrik mesajları yayımladı."
       },
       {
-        "title": "MHP Genel Başkanı Bahçeli'den yeni yıl mesajında \"Terörsüz Türkiye\" vurgusu",
+        "title": "AK Parti TBMM Grup Başkanı Güler'den emekli maaşları ve kademeli emekliliğe ilişkin açıklama",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-yeni-yil-mesajinda-terorsuz-turkiye-vurgusu/4177028",
-        "summary": "MHP Genel Başkanı Devlet Bahçeli, \"Terörsüz Türkiye hedefimizin müspet neticelerinin görülmesi, milli kaynaklarımızın kalkınma ve refah hamlelerine tahsisi 2027'deki başlıca gayele..."
+        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-tbmm-grup-baskani-gulerden-emekli-maaslari-ve-kademeli-emeklilige-iliskin-aciklama/4177492",
+        "summary": "AK Parti TBMM Grup Başkanı Güler, emekli maaşları ve kademeli emekliliğe ilişkin, \"Pazartesi günü itibarıyla enflasyon fark oranları ortaya çıktığında bu rakamlar belli olacaktır. ..."
       },
       {
-        "title": "Gümrükler Muhafaza ekipleri operasyonlarda 88,1 kilogram ve 147,6 litre uyuşturucu ele geçirdi",
+        "title": "Aile ve Sosyal Hizmetler Bakanı Göktaş: Yeni doğan bebeklerimizin yarınlar için umut olduğu bir dünya diliyoruz",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/gumrukler-muhafaza-ekipleri-operasyonlarda-88-1-kilogram-ve-147-6-litre-uyusturucu-ele-gecirdi/4177024",
-        "summary": "Ticaret Bakanlığı Gümrükler Muhafaza ekipleri, İstanbul Havalimanı ile İpsala ve Esendere gümrük kapılarında gerçekleştirdikleri 3 ayrı operasyonda 88,1 kilogram ve 147,6 litre uyu..."
+        "url": "https://www.aa.com.tr/tr/gundem/aile-ve-sosyal-hizmetler-bakani-goktas-yeni-dogan-bebeklerimizin-yarinlar-icin-umut-oldugu-bir-dunya-diliyoruz/4177445",
+        "summary": "Bakan Göktaş, \"Yeni doğan bebeklerimizin özellikle yarınlar için umut olduğu bir dünya diliyoruz. Gazze'de, Filistin'de ve dünyanın dört bir yanında zaman zaman savaş altında, zor ..."
       }
     ]
   }
