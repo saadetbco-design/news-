@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31 22:26:40",
+  "updated_at": "2027-01-01 13:19:38",
   "markets": {
-    "usd_try_kapalicarsi": "51.74 TL",
-    "eur_try_kapalicarsi": "54.87 TL",
+    "usd_try_kapalicarsi": "51.85 TL",
+    "eur_try_kapalicarsi": "54.82 TL",
     "gram_altin_kapalicarsi": "6,150 TL",
     "bist100": "13,270.00",
     "aselsan": "338.25 TL"
@@ -41,28 +41,28 @@
     ],
     "geo_news": [
       {
-        "title": "Yeni yılın ilk bebekleri dünyaya geldi",
+        "title": "İsrail askerlerince öldürülen Hind Receb'in annesi Visam, Galata'da Gazze'deki annelerle çocukların sesi oldu",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/yeni-yilin-ilk-bebekleri-dunyaya-geldi/4177556",
-        "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesi Sarıyer Yerleşkesi'ndeki yeni yılın ilk bebeklerini ziyaret etti."
+        "url": "https://www.aa.com.tr/tr/gundem/israil-askerlerince-oldurulen-hind-recebin-annesi-visam-galatada-gazzedeki-annelerle-cocuklarin-sesi-oldu/4178052",
+        "summary": "İsrail askerlerinin Gazze'de 6 yaşında öldürdüğü Hind Receb'in annesi Visam, Galata Köprüsü'ndeki Filistin'e destek eyleminde Gazze'deki çocuk ve annelerin acılarına dikkati çekere..."
       },
       {
-        "title": "Siyasilerden yeni yıl mesajları",
+        "title": "Cumhurbaşkanı Erdoğan, MHP Genel Başkanı Bahçeli'nin doğum gününü kutladı",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/siyasilerden-yeni-yil-mesajlari/4177528",
-        "summary": "Siyasiler, yeni yıl dolayısıyla tebrik mesajları yayımladı."
+        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-mhp-genel-baskani-bahcelinin-dogum-gununu-kutladi/4178039",
+        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, MHP Genel Başkanı Devlet Bahçeli'nin doğum gününü kutladı."
       },
       {
-        "title": "AK Parti TBMM Grup Başkanı Güler'den emekli maaşları ve kademeli emekliliğe ilişkin açıklama",
+        "title": "Cumhurbaşkanı Erdoğan, Rize Valiliğine ziyarette bulundu",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/ak-parti-tbmm-grup-baskani-gulerden-emekli-maaslari-ve-kademeli-emeklilige-iliskin-aciklama/4177492",
-        "summary": "AK Parti TBMM Grup Başkanı Güler, emekli maaşları ve kademeli emekliliğe ilişkin, \"Pazartesi günü itibarıyla enflasyon fark oranları ortaya çıktığında bu rakamlar belli olacaktır. ..."
+        "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-rize-valiligine-ziyarette-bulundu/4178035",
+        "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Rize Valiliğini ziyaret etti."
       },
       {
-        "title": "Aile ve Sosyal Hizmetler Bakanı Göktaş: Yeni doğan bebeklerimizin yarınlar için umut olduğu bir dünya diliyoruz",
+        "title": "Sahil Güvenlik ekipleri 2026'da denizlerde düzensiz göçle mücadeleyi sürdürdü",
         "source": "AA GÜNDEM",
-        "url": "https://www.aa.com.tr/tr/gundem/aile-ve-sosyal-hizmetler-bakani-goktas-yeni-dogan-bebeklerimizin-yarinlar-icin-umut-oldugu-bir-dunya-diliyoruz/4177445",
-        "summary": "Bakan Göktaş, \"Yeni doğan bebeklerimizin özellikle yarınlar için umut olduğu bir dünya diliyoruz. Gazze'de, Filistin'de ve dünyanın dört bir yanında zaman zaman savaş altında, zor ..."
+        "url": "https://www.aa.com.tr/tr/gundem/sahil-guvenlik-ekipleri-2026da-denizlerde-duzensiz-gocle-mucadeleyi-surdurdu/4177751",
+        "summary": "Türkiye'nin denizlerinde düzensiz göçle mücadele kapsamında devriye ve denetimlerini sürdüren Sahil Güvenlik Komutanlığı ekipleri, 2026'da göçmen kaçakçılığıyla mücadele ederken de..."
       }
     ]
   }
